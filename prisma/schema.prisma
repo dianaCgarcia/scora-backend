@@ -1,0 +1,138 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/* =========================
+   USER & AUTH
+========================= */
+
+model User {
+  id        Int       @id @default(autoincrement())
+  email     String?   @unique
+  username  String?   @unique
+  password  String?
+  language  Language  @default(EN)
+
+  authProviders AuthProvider[]
+
+  collectionsOwned   Collection[] @relation("OwnerCollections")
+  collectionsShared  CollectionMember[]
+
+  evaluations Evaluation[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AuthProvider {
+  id        Int      @id @default(autoincrement())
+  provider  AuthType
+  providerId String
+
+  userId Int
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerId])
+}
+
+/* =========================
+   COLLECTIONS
+========================= */
+
+model Collection {
+  id          Int      @id @default(autoincrement())
+  name        String
+
+  ownerId Int
+  owner   User @relation("OwnerCollections", fields: [ownerId], references: [id])
+
+  members CollectionMember[]
+  items   Item[]
+
+  createdAt DateTime @default(now())
+}
+
+model CollectionMember {
+  id           Int      @id @default(autoincrement())
+  permission   Permission
+
+  userId       Int
+  collectionId Int
+
+  user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  collection Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, collectionId])
+}
+
+/* =========================
+   ITEMS & EVALUATIONS
+========================= */
+
+model Item {
+  id           Int      @id @default(autoincrement())
+  name         String
+
+  collectionId Int
+  collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+
+  evaluations Evaluation[]
+}
+
+model Evaluation {
+  id       Int @id @default(autoincrement())
+
+  userId Int
+  itemId Int
+
+  ratingType RatingType
+  simpleRating SimpleRating?
+  numericRating Int?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, itemId])
+}
+
+/* =========================
+   ENUMS
+========================= */
+
+enum Permission {
+  READ
+  WRITE
+}
+
+enum AuthType {
+  LOCAL
+  GOOGLE
+  APPLE
+}
+
+enum Language {
+  EN
+  ES
+}
+
+enum RatingType {
+  SIMPLE
+  NUMERIC
+}
+
+enum SimpleRating {
+  NO_LIKE
+  LIKE
+  LOVE
+}
