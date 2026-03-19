@@ -6,6 +6,9 @@ import { PrismaModule } from './prisma/prisma.module';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { CollectionsModule } from './collections/collections.module';
+import { ItemsModule } from './items/items.module';
+import { CloudinaryModule } from './common/cloudinary.module';
+import { UploadsModule } from './uploads/uploads.module';
 
 @Module({
   imports: [
@@ -14,7 +17,11 @@ import { CollectionsModule } from './collections/collections.module';
     }),
     UsersModule, 
     AuthModule, 
-    PrismaModule, CollectionsModule 
+    PrismaModule,
+    CollectionsModule, 
+    ItemsModule,
+    CloudinaryModule,
+    UploadsModule
   ],
   controllers: [AppController],
   providers: [AppService],

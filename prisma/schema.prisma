@@ -54,6 +54,8 @@ model Collection {
   id          Int      @id @default(autoincrement())
   name        String
 
+  ratingType RatingType
+
   ownerId Int
   owner   User @relation("OwnerCollections", fields: [ownerId], references: [id])
 
@@ -84,10 +86,16 @@ model Item {
   id           Int      @id @default(autoincrement())
   name         String
 
+  imageUrl     String?   
+  imagePublicId String? 
+
   collectionId Int
   collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
 
   evaluations Evaluation[]
+  createdAt DateTime @default(now())
+
+  @@unique([collectionId, name])
 }
 
 model Evaluation {
@@ -96,7 +104,6 @@ model Evaluation {
   userId Int
   itemId Int
 
-  ratingType RatingType
   simpleRating SimpleRating?
   numericRating Int?
 

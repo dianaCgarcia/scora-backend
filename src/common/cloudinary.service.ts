@@ -1,25 +1,36 @@
 import { Injectable } from '@nestjs/common';
-import { v2 as cloudinary, UploadApiResponse, UploadApiErrorResponse } from 'cloudinary';
-import { Readable } from 'stream';
+import { v2 as cloudinary } from 'cloudinary';
+import { ConfigService } from '@nestjs/config';
 
 @Injectable()
 export class CloudinaryService {
-  async uploadImage(file: Express.Multer.File): Promise<string> {
-    return new Promise((resolve, reject) => {
-      const upload = cloudinary.uploader.upload_stream(
-        (error: UploadApiErrorResponse, result: UploadApiResponse) => {
-        if (error) return reject(error);
-        
-        if (!result) {
-            return reject(new Error('Error al subir imagen: El resultado de Cloudinary es indefinido.'));
-        }
-        resolve(result.secure_url); 
-      });
-      const stream = new Readable();
-      stream.push(file.buffer);
-      stream.push(null);
-
-      stream.pipe(upload);
+  constructor(private configService: ConfigService) {
+    cloudinary.config({
+      cloud_name: this.configService.get<string>('CLOUDINARY_CLOUD_NAME'),
+      api_key: this.configService.get<string>('CLOUDINARY_API_KEY'),
+      api_secret: this.configService.get<string>('CLOUDINARY_API_SECRET'),
     });
+  }
+
+  generateSignature() {
+    const timestamp = Math.round(new Date().getTime() / 1000);
+    const folder = 'evaluations';
+
+    const signature = cloudinary.utils.api_sign_request(
+      { timestamp, folder },
+      this.configService.get<string>('CLOUDINARY_API_SECRET'),
+    );
+
+    return {
+      timestamp,
+      folder,
+      signature,
+      apiKey: this.configService.get<string>('CLOUDINARY_API_KEY'),
+      cloudName: this.configService.get<string>('CLOUDINARY_CLOUD_NAME'),
+    };
+  }
+
+  async deleteImage(publicId: string) {
+    return cloudinary.uploader.destroy(publicId);
   }
 }

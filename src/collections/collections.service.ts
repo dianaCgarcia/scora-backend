@@ -23,11 +23,14 @@ export class CollectionsService {
   }
 
   //Create a new collection
-  async create(data: { ownerId: number; name: string }) {
+  async create(data: { ownerId: number; name: string; ratingType: any }) {
     return this.prisma.collection.create({
       data: {
         name: data.name,
-        ownerId: data.ownerId,
+        ratingType: data.ratingType,
+        owner: {
+          connect: { id: data.ownerId },
+        },
       },
     });
   }

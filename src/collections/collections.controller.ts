@@ -4,10 +4,10 @@ import { CreateCollectionDto } from './dto/create-collection.dto';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { AddMemberDto } from './dto/add-member.dto';
-import { permission } from 'process';
 
 @Controller('collections')
 @UseGuards(JwtAuthGuard)
+
 export class CollectionsController {
   constructor(private readonly collectionsService: CollectionsService) {}
 
@@ -16,6 +16,7 @@ export class CollectionsController {
     return this.collectionsService.create({
       ownerId: req.user.id,
       name: dto.name,
+      ratingType: dto.ratingType,
     });
   }
 
