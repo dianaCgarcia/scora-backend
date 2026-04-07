@@ -4,64 +4,26 @@ import { UpdateItemDto } from './dto/update-item.dto';
 import { PrismaService } from '../prisma/prisma.service';
 import { CloudinaryService } from '../common/cloudinary.service';
 import {
-  ForbiddenException,
   NotFoundException,
   ConflictException,
 } from '@nestjs/common';
-import { Permission } from '@prisma/client';
+import { CollectionPermissionsService } from '../common/permissions/collection-permissions.service';
 
 @Injectable()
 export class ItemsService {
   constructor(
     private readonly prisma: PrismaService,
+    private readonly permissions: CollectionPermissionsService,
+
     private readonly cloudinaryService: CloudinaryService,
   ) {}
-
-  private async getCollectionWithPermission(
-    collectionId: number,
-    userId: number,
-    requiredPermission: 'read' | 'write',
-  ) {
-    const collection = await this.prisma.collection.findUnique({
-      where: { id: collectionId },
-      include: { members: true },
-    });
-
-    if (!collection) {
-      throw new NotFoundException('Collection not found');
-    }
-
-    const isOwner = collection.ownerId === userId;
-
-    const member = collection.members.find(
-      (m) => m.userId === userId,
-    );
-
-    const canRead =
-      isOwner ||
-      member?.permission === Permission.READ ||
-      member?.permission === Permission.WRITE;
-
-    const canWrite =
-      isOwner || member?.permission === Permission.WRITE;
-
-    if (requiredPermission === 'read' && !canRead) {
-      throw new ForbiddenException('No permission to view items');
-    }
-
-    if (requiredPermission === 'write' && !canWrite) {
-      throw new ForbiddenException('No permission to modify items');
-    }
-
-    return collection;
-  }
   
   async create(
     collectionId: number,
     userId: number,
     dto: CreateItemDto,
   ) {
-    await this.getCollectionWithPermission(collectionId, userId, 'write');
+    await this.permissions.verify(collectionId, userId, 'write');
 
     if (dto.imageUrl && !dto.imagePublicId || !dto.imageUrl && dto.imagePublicId) {
       throw new BadRequestException("Invalid image data");
@@ -89,7 +51,7 @@ export class ItemsService {
   }
 
   async findAll(collectionId: number, userId: number) {
-    await this.getCollectionWithPermission(collectionId, userId, 'read');
+    await this.permissions.verify(collectionId, userId, 'read');
 
     return this.prisma.item.findMany({
       where: { collectionId },
@@ -102,7 +64,7 @@ export class ItemsService {
     itemId: number,
     userId: number,
   ) {
-    await this.getCollectionWithPermission(collectionId, userId, 'read');
+    await this.permissions.verify(collectionId, userId, 'read');
 
     const item = await this.prisma.item.findFirst({
       where: {
@@ -124,7 +86,7 @@ export class ItemsService {
     userId: number,
     dto: UpdateItemDto,
   ) {
-    await this.getCollectionWithPermission(collectionId, userId, 'write');
+    await this.permissions.verify(collectionId, userId, 'write');
 
     const existingItem = await this.prisma.item.findFirst({
       where: {
@@ -165,7 +127,7 @@ export class ItemsService {
     itemId: number,
     userId: number,
   ) {
-    await this.getCollectionWithPermission(collectionId, userId, 'write');
+    await this.permissions.verify(collectionId, userId, 'write');
 
     const existingItem = await this.prisma.item.findFirst({
       where: {

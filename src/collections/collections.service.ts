@@ -2,10 +2,14 @@ import { Injectable, ForbiddenException, NotFoundException } from '@nestjs/commo
 import { PrismaService } from '../prisma/prisma.service';
 import { Permission } from '@prisma/client';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
+import { CollectionPermissionsService } from '../common/permissions/collection-permissions.service';
 
 @Injectable()
 export class CollectionsService {
-  constructor(private readonly prisma: PrismaService) {}
+  constructor(
+    private readonly prisma: PrismaService,
+    private readonly permissions: CollectionPermissionsService,
+  ) {}
 
   //Create a new member for a collection with the specified permission
   private async createMember(
@@ -91,19 +95,14 @@ export class CollectionsService {
 
     if (!collection) return null;
 
-    if (collection.ownerId === userId) {
-      return { ...collection, role: 'OWNER' };
-    }
+    await this.permissions.verify(collectionId, userId, 'read');
 
-    const member = collection.members.find(
-      (m) => m.userId === userId,
-    );
+    const isOwner = collection.ownerId === userId;
+    const member = collection.members.find(m => m.userId === userId);
 
-    if (!member) {
-      throw new ForbiddenException('You do not have access to this collection');
-    }
+    const role = isOwner ? 'OWNER' : member?.permission;
 
-    return { ...collection, role: member.permission };
+    return { ...collection, role };
   }
 
   //Create a new member for a collection with the specified permission, only if the requester has the necessary permissions
@@ -115,30 +114,7 @@ export class CollectionsService {
   }) {
     const { collectionId, requesterId, userId, permission } = data;
 
-    const collection = await this.prisma.collection.findUnique({
-      where: { id: collectionId },
-      include: {
-        members: true,
-      },
-    });
-
-    if (!collection) {
-      throw new NotFoundException('Collection not found');
-    }
-
-    // OWNER
-    if (collection.ownerId === requesterId) {
-      return this.createMember(collectionId, userId, permission);
-    }
-
-    // MEMBER WITH WRITE
-    const requesterMembership = collection.members.find(
-      (m) => m.userId === requesterId,
-    );
-
-    if (!requesterMembership || requesterMembership.permission !== Permission.WRITE) {
-      throw new ForbiddenException('You do not have permission to add members');
-    }
+    await this.permissions.verify(collectionId, requesterId, 'write');
 
     return this.createMember(collectionId, userId, permission);
   }
@@ -158,15 +134,7 @@ export class CollectionsService {
       throw new NotFoundException('Collection not found');
     }
 
-    if (collection.ownerId !== userId) {
-      const member = collection.members.find(
-        (m) => m.userId === userId && m.permission === Permission.WRITE,
-      );
-
-      if (!member) {
-        throw new ForbiddenException('You cannot update this collection');
-      }
-    }
+    await this.permissions.verify(collectionId, userId, 'write');    
 
     return this.prisma.collection.update({
       where: { id: collectionId },
@@ -186,10 +154,8 @@ export class CollectionsService {
       throw new NotFoundException('Collection not found');
     }
 
-    if (collection.ownerId !== userId) {
-      throw new ForbiddenException('Only owner can delete the collection');
-    }
-
+    await this.permissions.verify(collectionId, userId, 'owner');
+    
     await this.prisma.collection.delete({
       where: { id: collectionId },
     });
