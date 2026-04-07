@@ -55,12 +55,16 @@ model Collection {
   name        String
 
   ratingType RatingType
+  numericMin      Float?
+  numericMax      Float?
+  allowDecimals   Boolean? @default(false)
 
   ownerId Int
   owner   User @relation("OwnerCollections", fields: [ownerId], references: [id])
 
   members CollectionMember[]
   items   Item[]
+  detailFields DetailField[]
 
   createdAt DateTime @default(now())
 }
@@ -93,9 +97,8 @@ model Item {
   collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
 
   evaluations Evaluation[]
+  detailValues DetailValue[]
   createdAt DateTime @default(now())
-
-  @@unique([collectionId, name])
 }
 
 model Evaluation {
@@ -105,12 +108,49 @@ model Evaluation {
   itemId Int
 
   simpleRating SimpleRating?
-  numericRating Int?
+  numericRating Float?
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
   item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
 
   @@unique([userId, itemId])
+}
+
+/* =========================
+   DETAIL FIELDS (HOJA DE DETALLES)
+========================= */
+
+model DetailField {
+  id           Int              @id @default(autoincrement())
+  name         String
+  type         DetailFieldType  // STRING, MULTI_STRING, NUMBER, YEAR
+  collectionId Int
+  collection   Collection        @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+
+  options      DetailOption[]
+  values       DetailValue[]
+}
+
+model DetailOption {
+  id      Int         @id @default(autoincrement())
+  value   String
+  fieldId Int
+  field   DetailField @relation(fields: [fieldId], references: [id], onDelete: Cascade)
+
+  @@unique([fieldId, value]) 
+}
+
+model DetailValue {
+  id         Int         @id @default(autoincrement())
+  itemId     Int
+  item       Item        @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  fieldId    Int
+  field      DetailField @relation(fields: [fieldId], references: [id], onDelete: Cascade)
+
+  valueString       String?
+  valueStringArray  String[]
+  valueNumber       Float?
 }
 
 /* =========================
@@ -142,4 +182,11 @@ enum SimpleRating {
   NO_LIKE
   LIKE
   LOVE
+}
+
+enum DetailFieldType {
+  STRING
+  MULTI_STRING
+  NUMBER
+  YEAR
 }
