@@ -107,8 +107,10 @@ model Evaluation {
   userId Int
   itemId Int
 
-  simpleRating SimpleRating?
+  simpleRating SimpleRating? 
   numericRating Float?
+
+  notes String? // Observation field (free text field)
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
   item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
@@ -117,7 +119,7 @@ model Evaluation {
 }
 
 /* =========================
-   DETAIL FIELDS (HOJA DE DETALLES)
+   DETAIL FIELDS 
 ========================= */
 
 model DetailField {
