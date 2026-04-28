@@ -54,6 +54,10 @@ export class AuthService {
     throw new UnauthorizedException('Credenciales inválidas');
   }
 
+  if (!user.password) {
+    throw new UnauthorizedException('Credenciales inválidas');
+  }
+
   const passwordMatch = await bcrypt.compare(password, user.password);
 
   if (!passwordMatch) {

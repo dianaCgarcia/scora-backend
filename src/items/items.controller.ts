@@ -3,6 +3,7 @@ import { ItemsService } from './items.service';
 import { CreateItemDto } from './dto/create-item.dto';
 import { UpdateItemDto } from './dto/update-item.dto';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
+import { Request } from 'express';
 
 @Controller('collections/:collectionId/items')
 @UseGuards(JwtAuthGuard)
@@ -12,7 +13,7 @@ export class ItemsController {
 
   @Post()
   create(@Param('collectionId', ParseIntPipe) collectionId: number,
-    @Req() req,
+    @Req() req: Request,
     @Body() dto: CreateItemDto,
   ) {
     return this.itemsService.create(
@@ -25,7 +26,7 @@ export class ItemsController {
   @Get()
   findAll(
     @Param('collectionId', ParseIntPipe) collectionId: number,
-    @Req() req,
+    @Req() req: Request,
   ) {
     return this.itemsService.findAll(
       collectionId,
@@ -37,7 +38,7 @@ export class ItemsController {
   findOne(
     @Param('collectionId', ParseIntPipe) collectionId: number,
     @Param('itemId', ParseIntPipe) itemId: number,
-    @Req() req,
+    @Req() req: Request,
   ) {
     return this.itemsService.findOne(
       collectionId,
@@ -49,7 +50,7 @@ export class ItemsController {
   @Patch(':itemId')
   update(@Param('collectionId', ParseIntPipe) collectionId: number,
     @Param('itemId', ParseIntPipe) itemId: number,
-    @Req() req,
+    @Req() req: Request,
     @Body() dto: UpdateItemDto,
   ) {
     return this.itemsService.update(collectionId,
@@ -62,7 +63,7 @@ export class ItemsController {
   remove(
     @Param('collectionId', ParseIntPipe) collectionId: number,
     @Param('itemId', ParseIntPipe) itemId: number,
-    @Req() req,
+    @Req() req: Request,
   ) {
     return this.itemsService.remove(collectionId, itemId, req.user.id);
   }

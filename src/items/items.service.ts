@@ -41,7 +41,12 @@ export class ItemsService {
         },
       });
     } catch (error) {
-      if (error.code === 'P2002') {
+      if (
+        typeof error === 'object' &&
+        error !== null &&
+        'code' in error &&
+        error.code === 'P2002'
+      ) {
         throw new ConflictException(
           'Item name already exists in this collection',
         );
@@ -113,7 +118,12 @@ export class ItemsService {
         },
       });
     } catch (error) {
-      if (error.code === 'P2002') {
+      if (
+        typeof error === 'object' &&
+        error !== null &&
+        'code' in error &&
+        error.code === 'P2002'
+      ) {
         throw new ConflictException(
           'Item name already exists in this collection',
         );

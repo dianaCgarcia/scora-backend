@@ -4,6 +4,7 @@ import { CreateCollectionDto } from './dto/create-collection.dto';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { AddMemberDto } from './dto/add-member.dto';
+import { Request } from 'express';
 
 @Controller('collections')
 @UseGuards(JwtAuthGuard)
@@ -12,7 +13,7 @@ export class CollectionsController {
   constructor(private readonly collectionsService: CollectionsService) {}
 
   @Post()
-  create(@Req() req, @Body() dto: CreateCollectionDto) {
+  create(@Req() req: Request, @Body() dto: CreateCollectionDto) {
     return this.collectionsService.create({
       ownerId: req.user.id,
       name: dto.name,
@@ -21,19 +22,19 @@ export class CollectionsController {
   }
 
   @Get()
-  findAll(@Req() req) {
+  findAll(@Req() req: Request) {
     return this.collectionsService.findAllForUser(req.user.id);
   }
 
   @Get(':id')
-  findOne(@Req() req, @Param('id') id: string) {
+  findOne(@Req() req: Request, @Param('id') id: string) {
     return this.collectionsService.findOne(+id, req.user.id);
   }
 
   @Post(':id/members')
   addMember(
     @Param('id', ParseIntPipe) collectionId: number,
-    @Req() req,
+    @Req() req: Request,
     @Body() dto: AddMemberDto,
   ) {
     return this.collectionsService.addMember({
@@ -47,7 +48,7 @@ export class CollectionsController {
   @Patch(':id')
   update(
     @Param('id', ParseIntPipe) id: number,
-    @Req() req,
+    @Req() req: Request,
     @Body() dto: UpdateCollectionDto,
   ) {
     return this.collectionsService.update(id, req.user.id, dto);
@@ -55,7 +56,7 @@ export class CollectionsController {
 
   @Delete(':id')
   @HttpCode(204)
-  remove(@Param('id', ParseIntPipe) id: number, @Req() req) {
+  remove(@Param('id', ParseIntPipe) id: number, @Req() req: Request) {
     return this.collectionsService.remove(id, req.user.id);
   }
 }

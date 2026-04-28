@@ -3,8 +3,8 @@ import { Permission } from "@prisma/client";
 
 export class AddMemberDto {
   @IsInt()
-  userId: number;
+  userId!: number;
 
   @IsEnum(Permission)
-  permission: Permission;
+  permission!: Permission;
 }
