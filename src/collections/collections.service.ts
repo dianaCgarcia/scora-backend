@@ -1,6 +1,6 @@
 import { Injectable, ForbiddenException, NotFoundException } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
-import { Permission } from '@prisma/client';
+import { Permission, RatingType } from '@prisma/client';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { CollectionPermissionsService } from '../common/permissions/collection-permissions.service';
 
@@ -27,11 +27,41 @@ export class CollectionsService {
   }
 
   //Create a new collection
-  async create(data: { ownerId: number; name: string; ratingType: any }) {
+  async create(data: {
+    ownerId: number;
+    name: string;
+    ratingType: RatingType;
+    numericMin?: number;
+    numericMax?: number;
+    allowDecimals?: boolean;
+  }) {
+    if (data.ratingType === RatingType.NUMERIC) {
+      if (data.numericMin === undefined || data.numericMax === undefined || data.allowDecimals === undefined) {
+        throw new ForbiddenException(
+          'numericMin, numericMax, and allowDecimals are required for numeric ratings',
+        );
+      }
+
+      if (data.numericMin >= data.numericMax) {
+        throw new ForbiddenException(
+          'numericMin must be less than numericMax',
+        );
+      }
+    }
+
+    if (data.ratingType === RatingType.SIMPLE) {
+      data.numericMin = undefined;
+      data.numericMax = undefined;
+      data.allowDecimals = undefined;
+    }
+    
     return this.prisma.collection.create({
       data: {
         name: data.name,
         ratingType: data.ratingType,
+        numericMin: data.numericMin,
+        numericMax: data.numericMax,
+        allowDecimals: data.allowDecimals,
         owner: {
           connect: { id: data.ownerId },
         },

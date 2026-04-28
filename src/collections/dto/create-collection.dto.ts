@@ -1,11 +1,23 @@
 import { RatingType } from "@prisma/client";
-import { IsEnum, IsString, MinLength } from "class-validator";
+import { IsBoolean, IsEnum, IsNumber, IsOptional, IsString, MinLength } from "class-validator";
 
 export class CreateCollectionDto {
     @IsString()
     @MinLength(3)
-    name: string;
+    name!: string;
 
     @IsEnum(RatingType)
-    ratingType: RatingType;
+    ratingType!: RatingType;
+
+    @IsOptional()
+    @IsNumber()
+    numericMin?: number;
+
+    @IsOptional()
+    @IsNumber()
+    numericMax?: number;
+    
+    @IsOptional()
+    @IsBoolean()
+    allowDecimals?: boolean;
 }
