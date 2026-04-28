@@ -16,8 +16,7 @@ export class CollectionsController {
   create(@Req() req: Request, @Body() dto: CreateCollectionDto) {
     return this.collectionsService.create({
       ownerId: req.user.id,
-      name: dto.name,
-      ratingType: dto.ratingType,
+      ...dto
     });
   }
 

@@ -149,7 +149,7 @@ export class CollectionsService {
     return this.createMember(collectionId, userId, permission);
   }
 
-  //Update collection name, only if the requester has the necessary permissions
+  //Update collection name and rating configuration, only if the requester has the necessary permissions
   async update(
     collectionId: number,
     userId: number,
@@ -164,12 +164,45 @@ export class CollectionsService {
       throw new NotFoundException('Collection not found');
     }
 
-    await this.permissions.verify(collectionId, userId, 'write');    
+    await this.permissions.verify(collectionId, userId, 'write');
+
+    const nextRatingType = dto.ratingType ?? collection.ratingType;
+    let numericMin = dto.numericMin ?? collection.numericMin ?? undefined;
+    let numericMax = dto.numericMax ?? collection.numericMax ?? undefined;
+    let allowDecimals = dto.allowDecimals ?? collection.allowDecimals ?? undefined;
+
+    if (nextRatingType === RatingType.NUMERIC) {
+      if (
+        numericMin === undefined ||
+        numericMax === undefined ||
+        allowDecimals === undefined
+      ) {
+        throw new ForbiddenException(
+          'numericMin, numericMax, and allowDecimals are required for numeric ratings',
+        );
+      }
+
+      if (numericMin >= numericMax) {
+        throw new ForbiddenException(
+          'numericMin must be less than numericMax',
+        );
+      }
+    }
+
+    if (nextRatingType === RatingType.SIMPLE) {
+      numericMin = undefined;
+      numericMax = undefined;
+      allowDecimals = undefined;
+    }
 
     return this.prisma.collection.update({
       where: { id: collectionId },
       data: {
         name: dto.name,
+        ratingType: nextRatingType,
+        numericMin,
+        numericMax,
+        allowDecimals,
       },
     });
   }
