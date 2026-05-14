@@ -44,4 +44,19 @@ export class CollectionPermissionsService {
 
     return collection;
   }
+
+  async getCollectionIdFromItem(itemId: number): Promise<number> {
+    const item = await this.prisma.item.findUnique({
+      where: { id: itemId },
+      select: {
+        collectionId: true,
+      },
+    });
+
+    if (!item) {
+      throw new NotFoundException('Item not found');
+    }
+
+    return item.collectionId;
+  }
 }
