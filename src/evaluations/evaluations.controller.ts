@@ -31,7 +31,10 @@ export class EvaluationsController {
   }
 
   @Delete(':id')
-  remove(@Param('id') id: string) {
-    return this.evaluationsService.remove(+id);
+  remove(
+    @Param('itemId') itemId: number,
+    @Req() req: Request
+  ) {
+    return this.evaluationsService.remove(itemId, req.user.id);
   }
 }
