@@ -1,0 +1,37 @@
+# Despliegue en Render (New > Blueprint).
+# Las variables con "sync: false" se cargan a mano en Render: nunca van en el repo.
+services:
+  - type: web
+    name: scora-backend
+    runtime: node
+    plan: free
+    region: virginia
+    branch: main
+    # --include=dev: con NODE_ENV=production npm saltea las devDependencies,
+    # y ahí están el CLI de Nest y el de Prisma.
+    buildCommand: npm ci --include=dev && npx prisma generate && npm run build
+    # Las migraciones van en el arranque porque el plan gratis no tiene pre-deploy.
+    startCommand: npx prisma migrate deploy && npm run start:prod
+    healthCheckPath: /api
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      # Neon: usar la conexión directa (sin "-pooler" en el host).
+      - key: DATABASE_URL
+        sync: false
+      - key: R2_ACCOUNT_ID
+        sync: false
+      - key: R2_ACCESS_KEY_ID
+        sync: false
+      - key: R2_SECRET_ACCESS_KEY
+        sync: false
+      - key: R2_BUCKET_NAME
+        sync: false
+      - key: R2_PUBLIC_URL
+        sync: false
