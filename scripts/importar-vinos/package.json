@@ -1,0 +1,17 @@
+{
+  "name": "scora-importar-vinos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Carga masiva de vinos en Scora desde una planilla y una carpeta de fotos",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "sharp": "^0.34.0"
+  }
+}

@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { test } from 'node:test';
+import { normalizar, rutaFoto, validarVinos } from './planilla.mjs';
+
+const vino = (cambios = {}) => ({
+  fila: 2,
+  foto: 'Tannat/8-10 Pisano.jpg',
+  nombre: 'PISANO TANNAT 2023',
+  bodega: 'PISANO',
+  tipo: 'TINTO',
+  cepa: ['TANNAT'],
+  cosecha: 2023,
+  pais: 'URUGUAY',
+  region: '',
+  puntaje: 8,
+  notas: '',
+  ...cambios,
+});
+
+test('un vino completo no tiene problemas', () => {
+  assert.deepEqual(validarVinos([vino()]), []);
+});
+
+test('la cosecha es opcional y el puntaje admite decimales', () => {
+  assert.deepEqual(validarVinos([vino({ cosecha: null, puntaje: 7.5 })]), []);
+});
+
+for (const [caso, cambios] of [
+  ['sin bodega', { bodega: '' }],
+  ['tipo desconocido', { tipo: 'BLEND' }],
+  ['sin puntaje', { puntaje: null }],
+  ['puntaje fuera de escala', { puntaje: 11 }],
+  ['puntaje que no es un número', { puntaje: NaN }],
+  ['cosecha inválida', { cosecha: 20 }],
+]) {
+  test(`detecta: ${caso}`, () => {
+    assert.equal(validarVinos([vino(cambios)]).length, 1);
+  });
+}
+
+test('detecta nombres repetidos', () => {
+  const problemas = validarVinos([vino(), vino({ fila: 3, foto: 'otra.jpg' })]);
+  assert.match(problemas[0], /Fila 3: nombre repetido con la fila 2/);
+});
+
+test('normalizar unifica mayúsculas, espacios y acentos', () => {
+  assert.equal(normalizar('  Garzo\u0301n '), 'GARZÓN');
+});
+
+test('rutaFoto no permite salir de la carpeta', () => {
+  assert.equal(rutaFoto('/fotos', 'Tannat\\a.jpg'), path.resolve('/fotos/Tannat/a.jpg'));
+  assert.throws(() => rutaFoto('/fotos', '../secreto.jpg'));
+});
