@@ -1,40 +1,36 @@
-import { Controller, Get, Post, Body, Patch, Param, Delete, Req, UseGuards } from '@nestjs/common';
+import {
+  Controller,
+  Get,
+  Post,
+  Body,
+  Param,
+  Delete,
+  Req,
+  UseGuards,
+} from '@nestjs/common';
 import { EvaluationsService } from './evaluations.service';
-import { CreateEvaluationDto } from './dto/create-evaluation.dto';
-import { UpdateEvaluationDto } from './dto/update-evaluation.dto';
+import { UpsertEvaluationDto } from './dto/upsert-evaluation.dto';
 import { Request } from 'express';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 
-@Controller('items/:itemId/evaluations')
+@Controller('evaluations')
 @UseGuards(JwtAuthGuard)
-
 export class EvaluationsController {
   constructor(private readonly evaluationsService: EvaluationsService) {}
 
+  // Upsert por (itemId, userId). Ver doc 07, diagrama de secuencia "Evaluación Dinámica".
   @Post()
-  create(
-    @Param('itemId') itemId: number,
-    @Req() req: Request,
-    @Body() createEvaluationDto: CreateEvaluationDto) {
-    return this.evaluationsService.create(
-      createEvaluationDto, 
-      req.user.id, 
-      itemId
-    );
+  upsert(@Req() req: Request, @Body() dto: UpsertEvaluationDto) {
+    return this.evaluationsService.upsert(req.user.id, dto);
   }
 
-  @Patch(':id')
-  update(@Param('itemId') itemId: number, 
-  @Req() req: Request,
-  @Body() dto: UpdateEvaluationDto) {
-    return this.evaluationsService.update(itemId, dto, req.user.id);
+  @Get('item/:itemId')
+  findAllForItem(@Param('itemId') itemId: string, @Req() req: Request) {
+    return this.evaluationsService.findAllForItem(itemId, req.user.id);
   }
 
-  @Delete(':id')
-  remove(
-    @Param('itemId') itemId: number,
-    @Req() req: Request
-  ) {
-    return this.evaluationsService.remove(itemId, req.user.id);
+  @Delete('item/:itemId')
+  remove(@Param('itemId') itemId: string, @Req() req: Request) {
+    return this.evaluationsService.remove(req.user.id, itemId);
   }
 }

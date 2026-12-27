@@ -45,10 +45,9 @@ export class AuthService {
   }
 
   async login(dto: LoginDto) {
-  const { credential, password } = dto;
+  const { email, password } = dto;
 
-  // Buscar por email O nombreUsuario
-  const user = await this.usersService.findByEmailOrUsername(credential);
+  const user = await this.usersService.findByEmail(email);
 
   if (!user) {
     throw new UnauthorizedException('Credenciales inválidas');

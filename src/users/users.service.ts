@@ -25,14 +25,6 @@ export class UsersService {
     });
   }
 
-  findByEmailOrUsername(credential: string) {
-    return this.prisma.user.findFirst({
-      where: {
-        OR: [{ email: credential }, { username: credential }],
-      },
-    });
-  }
-
   async createUser(data: CreateUserInput) {
     const { email, username, password, language } = data;
 
