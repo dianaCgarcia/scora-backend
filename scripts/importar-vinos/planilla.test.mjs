@@ -1,7 +1,11 @@
+import ExcelJS from 'exceljs';
+import JSZip from 'jszip';
 import assert from 'node:assert/strict';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { normalizar, rutaFoto, validarVinos } from './planilla.mjs';
+import { leerPlanilla, normalizar, rutaFoto, validarVinos } from './planilla.mjs';
 
 const vino = (cambios = {}) => ({
   fila: 2,
@@ -52,4 +56,22 @@ test('normalizar unifica mayúsculas, espacios y acentos', () => {
 test('rutaFoto no permite salir de la carpeta', () => {
   assert.equal(rutaFoto('/fotos', 'Tannat\\a.jpg'), path.resolve('/fotos/Tannat/a.jpg'));
   assert.throws(() => rutaFoto('/fotos', '../secreto.jpg'));
+});
+
+test('leerPlanilla ignora las imágenes, aunque exceljs no sepa leerlas', async (t) => {
+  const libro = new ExcelJS.Workbook();
+  const hoja = libro.addWorksheet('Vinos');
+  hoja.addRow(['Foto', 'Nombre', 'Bodega', 'Tipo']);
+  hoja.addRow(['a.jpg', 'Pisano Tannat', 'Pisano', 'Tinto']);
+  const zip = await JSZip.loadAsync(await libro.xlsx.writeBuffer());
+  zip.file('xl/drawings/drawing1.xml', '<wsDr xmlns="x"/>');
+  zip.file('xl/drawings/_rels/drawing1.xml.rels', '<Relationships/>');
+
+  const carpeta = await mkdtemp(path.join(tmpdir(), 'vinos-'));
+  t.after(() => rm(carpeta, { recursive: true }));
+  const archivo = path.join(carpeta, 'vinos.xlsx');
+  await writeFile(archivo, await zip.generateAsync({ type: 'nodebuffer' }));
+
+  const [leido] = await leerPlanilla(archivo);
+  assert.equal(leido.nombre, 'PISANO TANNAT');
 });

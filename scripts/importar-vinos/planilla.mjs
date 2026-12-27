@@ -1,4 +1,6 @@
 import ExcelJS from 'exceljs';
+import JSZip from 'jszip';
+import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 export const ESCALA = { min: 1, max: 10 };
@@ -47,7 +49,10 @@ function valorDeCelda(celda) {
 
 export async function leerPlanilla(archivo) {
   const libro = new ExcelJS.Workbook();
-  await libro.xlsx.readFile(archivo);
+  // Las imágenes no se usan y exceljs falla con las que guardan algunos programas, así que se quitan.
+  const zip = await JSZip.loadAsync(await readFile(archivo));
+  zip.remove('xl/drawings');
+  await libro.xlsx.load(await zip.generateAsync({ type: 'nodebuffer' }), { ignoreNodes: ['drawing'] });
   const hoja = libro.getWorksheet('Vinos') ?? libro.worksheets[0];
 
   const indices = {};
