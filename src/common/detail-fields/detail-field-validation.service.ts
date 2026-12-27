@@ -97,7 +97,10 @@ export class DetailFieldValidationService {
       case 'STRING':
         return !input.valueString || input.valueString.trim().length === 0;
       case 'MULTI_STRING':
-        return !input.valueStringArray || input.valueStringArray.length === 0;
+        return (
+          !input.valueStringArray ||
+          normalizeCatalogArray(input.valueStringArray).length === 0
+        );
       case 'NUMBER':
       case 'YEAR':
         return input.valueNumber === undefined || input.valueNumber === null;

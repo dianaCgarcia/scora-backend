@@ -10,9 +10,11 @@ import {
   ValidateNested,
 } from 'class-validator';
 import { Type } from 'class-transformer';
+import { Trim } from '../../common/decorators/trim.decorator';
 import { CreateDetailFieldDto } from './create-detail-field.dto';
 
 export class CreateCollectionDto {
+  @Trim()
   @IsString()
   @MinLength(3)
   name!: string;

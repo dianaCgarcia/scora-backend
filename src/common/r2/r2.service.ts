@@ -44,6 +44,9 @@ export class R2Service {
     this.client = new S3Client({
       region: 'auto',
       endpoint: `https://${accountId}.r2.cloudflarestorage.com`,
+      // Por defecto el SDK firma la URL con el checksum de un body vacío
+      // (x-amz-checksum-crc32=AAAAAA==), que no coincide con la imagen real.
+      requestChecksumCalculation: 'WHEN_REQUIRED',
       credentials: {
         accessKeyId: this.configService.getOrThrow<string>(
           'R2_ACCESS_KEY_ID',

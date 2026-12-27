@@ -1,6 +1,16 @@
 import { Injectable, BadRequestException } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
-import { Language } from '@prisma/client';
+import { Language, Prisma } from '@prisma/client';
+
+// Datos del usuario que se pueden devolver en una respuesta. Nunca incluye password.
+export const PUBLIC_USER_SELECT = {
+  id: true,
+  email: true,
+  username: true,
+  language: true,
+  createdAt: true,
+  updatedAt: true,
+} satisfies Prisma.UserSelect;
 
 interface CreateUserInput {
   email?: string;
@@ -12,6 +22,13 @@ interface CreateUserInput {
 @Injectable()
 export class UsersService {
   constructor(private readonly prisma: PrismaService) {}
+
+  findPublicById(id: string) {
+    return this.prisma.user.findUnique({
+      where: { id },
+      select: PUBLIC_USER_SELECT,
+    });
+  }
 
   findByEmail(email: string) {
     return this.prisma.user.findUnique({
@@ -55,6 +72,7 @@ export class UsersService {
         password,
         language: language ?? Language.EN,
       },
+      select: PUBLIC_USER_SELECT,
     });
   }
 }

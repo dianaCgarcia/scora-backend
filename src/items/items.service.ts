@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable } from '@nestjs/common';
+import { BadRequestException, Injectable, Logger } from '@nestjs/common';
 import { CreateItemDto } from './dto/create-item.dto';
 import { UpdateItemDto } from './dto/update-item.dto';
 import { PrismaService } from '../prisma/prisma.service';
@@ -14,6 +14,8 @@ const ITEM_DETAIL_INCLUDE = {
 
 @Injectable()
 export class ItemsService {
+  private readonly logger = new Logger(ItemsService.name);
+
   constructor(
     private readonly prisma: PrismaService,
     private readonly permissions: CollectionPermissionsService,
@@ -24,9 +26,7 @@ export class ItemsService {
   async create(userId: string, dto: CreateItemDto) {
     await this.permissions.verify(dto.collectionId, userId, 'write');
 
-    if ((dto.imageUrl && !dto.imagePublicId) || (!dto.imageUrl && dto.imagePublicId)) {
-      throw new BadRequestException('Invalid image data');
-    }
+    this.validateImage(dto, dto.collectionId);
 
     const normalizedName = normalizeCatalogText(dto.name);
 
@@ -113,16 +113,11 @@ export class ItemsService {
 
     await this.permissions.verify(existingItem.collectionId, userId, 'write');
 
-    if (
-      dto.imagePublicId &&
-      existingItem.imagePublicId &&
-      dto.imagePublicId !== existingItem.imagePublicId
-    ) {
-      await this.r2Service.deleteObject(existingItem.imagePublicId);
-    }
+    this.validateImage(dto, existingItem.collectionId);
 
+    let updatedItem;
     try {
-      return await this.prisma.$transaction(async (tx) => {
+      updatedItem = await this.prisma.$transaction(async (tx) => {
         if (dto.detailValues && dto.detailValues.length > 0) {
           const fields = await tx.detailField.findMany({
             where: { collectionId: existingItem.collectionId },
@@ -136,7 +131,9 @@ export class ItemsService {
             'update',
           );
 
-          const touchedFieldIds = builtValues.map((v) => v.fieldId);
+          // Todos los campos recibidos, también los vacíos: mandar un campo
+          // opcional vacío borra el valor que tenía.
+          const touchedFieldIds = dto.detailValues.map((v) => v.fieldId);
 
           await tx.detailValue.deleteMany({
             where: { itemId, fieldId: { in: touchedFieldIds } },
@@ -169,6 +166,17 @@ export class ItemsService {
       }
       throw error;
     }
+
+    // Recién después de guardar: si el update falla, la imagen vieja sigue en uso.
+    if (
+      dto.imagePublicId !== undefined &&
+      existingItem.imagePublicId &&
+      dto.imagePublicId !== existingItem.imagePublicId
+    ) {
+      await this.deleteImage(existingItem.imagePublicId);
+    }
+
+    return updatedItem;
   }
 
   async remove(itemId: string, userId: string) {
@@ -182,11 +190,45 @@ export class ItemsService {
 
     await this.permissions.verify(existingItem.collectionId, userId, 'write');
 
+    await this.prisma.item.delete({ where: { id: itemId } });
+
     if (existingItem.imagePublicId) {
-      await this.r2Service.deleteObject(existingItem.imagePublicId);
+      await this.deleteImage(existingItem.imagePublicId);
+    }
+  }
+
+  private validateImage(
+    dto: { imageUrl?: string | null; imagePublicId?: string | null },
+    collectionId: string,
+  ) {
+    const bothOmitted =
+      dto.imageUrl === undefined && dto.imagePublicId === undefined;
+    const bothNull = dto.imageUrl === null && dto.imagePublicId === null;
+    if (bothOmitted || bothNull) return;
+
+    if (!dto.imageUrl || !dto.imagePublicId) {
+      throw new BadRequestException(
+        'imageUrl e imagePublicId deben enviarse juntos',
+      );
     }
 
-    await this.prisma.item.delete({ where: { id: itemId } });
+    // La key se usa para borrar el objeto en R2: aceptar una ajena permitiría
+    // borrar imágenes de una colección sobre la que no se tiene permiso.
+    if (!dto.imagePublicId.startsWith(`items/${collectionId}/`)) {
+      throw new BadRequestException(
+        'imagePublicId no pertenece a esta colección',
+      );
+    }
+  }
+
+  // La base ya quedó actualizada: si R2 falla, queda un archivo suelto en el
+  // bucket, pero la operación del usuario no tiene que responder 500.
+  private async deleteImage(key: string) {
+    try {
+      await this.r2Service.deleteObject(key);
+    } catch (error) {
+      this.logger.warn(`No se pudo borrar la imagen "${key}" de R2: ${error}`);
+    }
   }
 
   private isUniqueConstraintError(error: unknown): boolean {

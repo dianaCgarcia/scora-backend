@@ -1,5 +1,4 @@
 import {
-  ArrayNotEmpty,
   IsArray,
   IsNumber,
   IsOptional,
@@ -17,7 +16,6 @@ export class DetailValueInputDto {
 
   @IsOptional()
   @IsArray()
-  @ArrayNotEmpty()
   @IsString({ each: true })
   valueStringArray?: string[];
 

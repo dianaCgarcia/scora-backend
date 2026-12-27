@@ -19,7 +19,7 @@ export class EvaluationsService {
 
   private validateEvaluationType(collection: Collection, dto: UpsertEvaluationDto) {
     if (collection.ratingType === RatingType.SIMPLE) {
-      if (dto.simpleRating === undefined || dto.numericRating !== undefined) {
+      if (dto.simpleRating == null || dto.numericRating != null) {
         throw new BadRequestException(
           'This collection only accepts simple ratings (simpleRating: true/false)',
         );
@@ -28,7 +28,7 @@ export class EvaluationsService {
     }
 
     // NUMERIC
-    if (dto.numericRating === undefined || dto.simpleRating !== undefined) {
+    if (dto.numericRating == null || dto.simpleRating != null) {
       throw new BadRequestException(
         'This collection only accepts numeric ratings',
       );
@@ -59,19 +59,13 @@ export class EvaluationsService {
         );
       }
     } else {
-      const decimalPlaces = this.countDecimalPlaces(dto.numericRating);
-      if (decimalPlaces > MAX_DECIMAL_PLACES) {
+      const rounded = Number(dto.numericRating.toFixed(MAX_DECIMAL_PLACES));
+      if (rounded !== dto.numericRating) {
         throw new BadRequestException(
           `This collection allows at most ${MAX_DECIMAL_PLACES} decimal places`,
         );
       }
     }
-  }
-
-  private countDecimalPlaces(value: number): number {
-    const text = value.toString();
-    const dotIndex = text.indexOf('.');
-    return dotIndex === -1 ? 0 : text.length - dotIndex - 1;
   }
 
   //Upsert de evaluación (clave única userId+itemId) + recálculo de averageScore del ítem.

@@ -7,12 +7,14 @@ import {
   ValidateNested,
 } from 'class-validator';
 import { Type } from 'class-transformer';
+import { Trim } from '../../common/decorators/trim.decorator';
 import { DetailValueInputDto } from '../../common/dto/detail-value-input.dto';
 
 export class CreateItemDto {
   @IsUUID()
   collectionId!: string;
 
+  @Trim()
   @IsString()
   @MinLength(1)
   name!: string;

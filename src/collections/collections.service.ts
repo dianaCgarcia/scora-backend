@@ -1,11 +1,11 @@
 import {
   BadRequestException,
-  ForbiddenException,
+  ConflictException,
   Injectable,
   NotFoundException,
 } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service';
-import { Permission, RatingType } from '@prisma/client';
+import { Permission, Prisma, RatingType } from '@prisma/client';
 import { CreateCollectionDto } from './dto/create-collection.dto';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { CreateDetailFieldDto } from './dto/create-detail-field.dto';
@@ -26,16 +26,16 @@ export class CollectionsService {
 
   private validateNumericConfig(data: {
     ratingType: RatingType;
-    numericMin?: number;
-    numericMax?: number;
-    allowDecimals?: boolean;
+    numericMin?: number | null;
+    numericMax?: number | null;
+    allowDecimals?: boolean | null;
   }) {
     if (data.ratingType !== RatingType.NUMERIC) return;
 
     if (
-      data.numericMin === undefined ||
-      data.numericMax === undefined ||
-      data.allowDecimals === undefined
+      data.numericMin == null ||
+      data.numericMax == null ||
+      data.allowDecimals == null
     ) {
       throw new BadRequestException(
         'numericMin, numericMax, and allowDecimals are required for numeric ratings',
@@ -163,9 +163,21 @@ export class CollectionsService {
       throw new BadRequestException('No podés invitarte a vos mismo');
     }
 
-    return this.prisma.collectionMember.create({
-      data: { collectionId, userId: invitedUser.id, permission },
-    });
+    try {
+      return await this.prisma.collectionMember.create({
+        data: { collectionId, userId: invitedUser.id, permission },
+      });
+    } catch (error) {
+      if (
+        error instanceof Prisma.PrismaClientKnownRequestError &&
+        error.code === 'P2002'
+      ) {
+        throw new ConflictException(
+          'Ese usuario ya es miembro de la colección',
+        );
+      }
+      throw error;
+    }
   }
 
   //Update collection. ratingType/numericMin/numericMax/allowDecimals son inmutables
@@ -189,17 +201,16 @@ export class CollectionsService {
       });
 
       if (evaluationCount > 0) {
-        throw new ForbiddenException(
+        throw new BadRequestException(
           'No se puede modificar el motor de evaluación (ratingType, numericMin, numericMax, allowDecimals) de una colección que ya tiene evaluaciones registradas',
         );
       }
     }
 
     const nextRatingType = dto.ratingType ?? collection.ratingType;
-    let numericMin = dto.numericMin ?? collection.numericMin ?? undefined;
-    let numericMax = dto.numericMax ?? collection.numericMax ?? undefined;
-    let allowDecimals =
-      dto.allowDecimals ?? collection.allowDecimals ?? undefined;
+    let numericMin = dto.numericMin ?? collection.numericMin;
+    let numericMax = dto.numericMax ?? collection.numericMax;
+    let allowDecimals = dto.allowDecimals ?? collection.allowDecimals;
 
     this.validateNumericConfig({
       ratingType: nextRatingType,
@@ -209,9 +220,11 @@ export class CollectionsService {
     });
 
     if (nextRatingType === RatingType.SIMPLE) {
-      numericMin = undefined;
-      numericMax = undefined;
-      allowDecimals = undefined;
+      // null y no undefined: para Prisma, undefined significa "no tocar" y
+      // el rango viejo quedaba guardado en una colección SIMPLE.
+      numericMin = null;
+      numericMax = null;
+      allowDecimals = null;
     }
 
     return this.prisma.collection.update({

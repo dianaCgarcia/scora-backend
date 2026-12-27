@@ -3,7 +3,7 @@ import { UsersService } from '../users/users.service';
 import { JwtService } from '@nestjs/jwt';
 import * as bcrypt from 'bcrypt';
 import { LoginDto } from './dto/login.dto';
-import { Language } from '@prisma/client';
+import { RegisterDto } from './dto/register.dto';
 
 @Injectable()
 export class AuthService {
@@ -12,16 +12,10 @@ export class AuthService {
     private jwt: JwtService,
   ) {}
 
-  async register(dto: { email?: string; username?: string; password: string, language?: Language }) {
-    if (!dto.email && !dto.username) {
-      throw new BadRequestException('Email or username is required');
-    }
-
-    if (dto.email) {
-      const emailExists = await this.usersService.findByEmail(dto.email);
-      if (emailExists) {
-        throw new BadRequestException('Email already registered');
-      }
+  async register(dto: RegisterDto) {
+    const emailExists = await this.usersService.findByEmail(dto.email);
+    if (emailExists) {
+      throw new BadRequestException('Email already registered');
     }
 
     if (dto.username) {
@@ -41,7 +35,7 @@ export class AuthService {
       language: dto.language
     });
 
-    return { user };
+    return { token: await this.signToken(user), user };
   }
 
   async login(dto: LoginDto) {
@@ -63,9 +57,13 @@ export class AuthService {
     throw new UnauthorizedException('Credenciales inválidas');
   }
 
-  const payload = { sub: user.id, email: user.email };
-  const token = await this.jwt.signAsync(payload);
+  return {
+    token: await this.signToken(user),
+    user: await this.usersService.findPublicById(user.id),
+  };
+  }
 
-  return { token };
+  private signToken(user: { id: string; email: string | null }) {
+    return this.jwt.signAsync({ sub: user.id, email: user.email });
   }
 }
