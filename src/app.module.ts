@@ -7,7 +7,6 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { CollectionsModule } from './collections/collections.module';
 import { ItemsModule } from './items/items.module';
-import { CloudinaryModule } from './common/cloudinary.module';
 import { UploadsModule } from './uploads/uploads.module';
 import { EvaluationsModule } from './evaluations/evaluations.module';
 
@@ -21,7 +20,6 @@ import { EvaluationsModule } from './evaluations/evaluations.module';
     PrismaModule,
     CollectionsModule, 
     ItemsModule,
-    CloudinaryModule,
     UploadsModule,
     EvaluationsModule
   ],

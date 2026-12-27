@@ -1,11 +1,12 @@
 import { Module } from '@nestjs/common';
 import { ItemsService } from './items.service';
 import { ItemsController } from './items.controller';
-import { CloudinaryModule } from '../common/cloudinary.module';
+import { R2Module } from '../common/r2/r2.module';
 import { PermissionsModule } from '../common/permissions/permissions.module';
+import { DetailFieldsModule } from '../common/detail-fields/detail-fields.module';
 
 @Module({
-  imports: [CloudinaryModule, PermissionsModule],
+  imports: [R2Module, PermissionsModule, DetailFieldsModule],
   controllers: [ItemsController],
   providers: [ItemsService],
 })

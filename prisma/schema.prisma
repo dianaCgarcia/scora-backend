@@ -1,9 +1,6 @@
 // This is your Prisma schema file,
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
 
-// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
-// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
-
 generator client {
   provider = "prisma-client-js"
 }
@@ -18,16 +15,17 @@ datasource db {
 ========================= */
 
 model User {
-  id        Int       @id @default(autoincrement())
-  email     String?   @unique
-  username  String?   @unique
-  password  String?
-  language  Language  @default(EN)
+  id       String  @id @default(uuid())
+  email    String? @unique
+  username String? @unique
+  password String?
+
+  language Language @default(EN)
 
   authProviders AuthProvider[]
 
-  collectionsOwned   Collection[] @relation("OwnerCollections")
-  collectionsShared  CollectionMember[]
+  collectionsOwned  Collection[]       @relation("OwnerCollections")
+  collectionsShared CollectionMember[]
 
   evaluations Evaluation[]
 
@@ -36,12 +34,12 @@ model User {
 }
 
 model AuthProvider {
-  id        Int      @id @default(autoincrement())
-  provider  AuthType
+  id         String   @id @default(uuid())
+  provider   AuthType
   providerId String
 
-  userId Int
-  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@unique([provider, providerId])
 }
@@ -51,30 +49,32 @@ model AuthProvider {
 ========================= */
 
 model Collection {
-  id          Int      @id @default(autoincrement())
+  id          String  @id @default(uuid())
   name        String
+  description String?
 
-  ratingType RatingType
-  numericMin      Float?
-  numericMax      Float?
-  allowDecimals   Boolean? @default(false)
+  ratingType    RatingType
+  numericMin    Float?
+  numericMax    Float?
+  allowDecimals Boolean?   @default(false)
 
-  ownerId Int
-  owner   User @relation("OwnerCollections", fields: [ownerId], references: [id])
+  ownerId String
+  owner   User   @relation("OwnerCollections", fields: [ownerId], references: [id])
 
-  members CollectionMember[]
-  items   Item[]
+  members      CollectionMember[]
+  items        Item[]
   detailFields DetailField[]
 
   createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 }
 
 model CollectionMember {
-  id           Int      @id @default(autoincrement())
-  permission   Permission
+  id         String     @id @default(uuid())
+  permission Permission
 
-  userId       Int
-  collectionId Int
+  userId       String
+  collectionId String
 
   user       User       @relation(fields: [userId], references: [id], onDelete: Cascade)
   collection Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
@@ -87,72 +87,94 @@ model CollectionMember {
 ========================= */
 
 model Item {
-  id           Int      @id @default(autoincrement())
-  name         String
+  id   String @id @default(uuid())
+  name String
 
-  imageUrl     String?   
-  imagePublicId String? 
+  imageUrl      String?
+  imagePublicId String?
 
-  collectionId Int
+  // Materializado: se recalcula en cada upsert de Evaluation (ver EvaluationsService).
+  // NUMERIC -> promedio de numericRating. SIMPLE -> % de simpleRating=true.
+  // null si el ítem todavía no tiene evaluaciones.
+  averageScore Float?
+
+  collectionId String
   collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
 
-  evaluations Evaluation[]
+  evaluations  Evaluation[]
   detailValues DetailValue[]
+
   createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([collectionId, name])
 }
 
 model Evaluation {
-  id       Int @id @default(autoincrement())
+  id String @id @default(uuid())
 
-  userId Int
-  itemId Int
+  userId String
+  itemId String
 
-  simpleRating SimpleRating? 
+  // SIMPLE: true = Like, false = Dislike. Nunca null una vez creada la fila
+  // (el frontend exige seleccionar una opción antes de habilitar "Guardar").
+  simpleRating Boolean?
+  // NUMERIC: validado en servicio contra numericMin/numericMax/allowDecimals de la Collection.
   numericRating Float?
 
-  notes String? // Observation field (free text field)
+  notes String? // Texto libre, sin normalizar
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
   item Item @relation(fields: [itemId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 
   @@unique([userId, itemId])
 }
 
 /* =========================
-   DETAIL FIELDS 
+   DETAIL FIELDS
 ========================= */
 
 model DetailField {
-  id           Int              @id @default(autoincrement())
+  id           String          @id @default(uuid())
   name         String
-  type         DetailFieldType  // STRING, MULTI_STRING, NUMBER, YEAR
-  collectionId Int
-  collection   Collection        @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  type         DetailFieldType // STRING, MULTI_STRING, NUMBER, YEAR
+  required     Boolean         @default(false)
+  collectionId String
+  collection   Collection      @relation(fields: [collectionId], references: [id], onDelete: Cascade)
 
-  options      DetailOption[]
-  values       DetailValue[]
+  // Catálogo de opciones sugeridas para MULTI_STRING. Se expande en runtime
+  // cuando el usuario ingresa un valor nuevo (ver DetailFieldValidationService).
+  options DetailOption[]
+  values  DetailValue[]
+
+  createdAt DateTime @default(now())
 }
 
 model DetailOption {
-  id      Int         @id @default(autoincrement())
-  value   String
-  fieldId Int
+  id      String      @id @default(uuid())
+  value   String // Siempre normalizado: TRIM + MAYÚSCULAS
+  fieldId String
   field   DetailField @relation(fields: [fieldId], references: [id], onDelete: Cascade)
 
-  @@unique([fieldId, value]) 
+  @@unique([fieldId, value])
 }
 
 model DetailValue {
-  id         Int         @id @default(autoincrement())
-  itemId     Int
-  item       Item        @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  id     String @id @default(uuid())
+  itemId String
+  item   Item   @relation(fields: [itemId], references: [id], onDelete: Cascade)
 
-  fieldId    Int
-  field      DetailField @relation(fields: [fieldId], references: [id], onDelete: Cascade)
+  fieldId String
+  field   DetailField @relation(fields: [fieldId], references: [id], onDelete: Cascade)
 
-  valueString       String?
-  valueStringArray  String[]
-  valueNumber       Float?
+  valueString      String? // STRING, normalizado
+  valueStringArray String[] // MULTI_STRING, cada elemento normalizado
+  valueNumber      Float? // NUMBER y YEAR
+
+  @@unique([itemId, fieldId])
 }
 
 /* =========================
@@ -178,12 +200,6 @@ enum Language {
 enum RatingType {
   SIMPLE
   NUMERIC
-}
-
-enum SimpleRating {
-  NO_LIKE
-  LIKE
-  LOVE
 }
 
 enum DetailFieldType {

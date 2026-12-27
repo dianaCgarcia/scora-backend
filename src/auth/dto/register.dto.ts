@@ -9,9 +9,9 @@ import {
 import { Language } from '@prisma/client';
 
 export class RegisterDto {
-  @IsOptional()
+  // Obligatorio: el login es solo por email, sin él la cuenta no podría entrar.
   @IsEmail()
-  email?: string;
+  email!: string;
 
   @IsOptional()
   @IsString()

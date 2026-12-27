@@ -1,23 +1,5 @@
-import { SimpleRating } from '@prisma/client';
-import { 
-    IsEnum,
-    IsNumber,
-    IsOptional,
-    IsString,
-    MaxLength,
-} from 'class-validator';
-
-export class UpdateEvaluationDto {
-  @IsOptional()
-  @IsEnum(SimpleRating)
-  simpleRating?: SimpleRating;
-
-  @IsOptional()
-  @IsNumber()
-  numericRating?: number;
-
-  @IsOptional()
-  @IsString()
-  @MaxLength(255)
-  notes?: string;
-}
+// ⚠️ ARCHIVO HUÉRFANO — reemplazado por `upsert-evaluation.dto.ts` en la Fase 1
+// (ver docs/08_FASE1_BACKEND_DECISIONS.md). Ya no se usa en ningún controller
+// ni service (el modelo pasó a ser upsert único, sin PATCH separado).
+// Podés borrarlo con seguridad.
+export { UpsertEvaluationDto as UpdateEvaluationDto } from './upsert-evaluation.dto';
