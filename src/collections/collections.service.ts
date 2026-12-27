@@ -180,6 +180,47 @@ export class CollectionsService {
     }
   }
 
+  //Cambiar el permiso de un miembro. Solo OWNER.
+  async updateMember(
+    collectionId: string,
+    requesterId: string,
+    memberUserId: string,
+    permission: Permission,
+  ) {
+    await this.permissions.verify(collectionId, requesterId, 'owner');
+    const member = await this.findMemberOrFail(collectionId, memberUserId);
+
+    return this.prisma.collectionMember.update({
+      where: { id: member.id },
+      data: { permission },
+    });
+  }
+
+  //Quitar a un miembro. Solo OWNER. Sus evaluaciones se conservan y siguen
+  //contando en el averageScore de los ítems.
+  async removeMember(
+    collectionId: string,
+    requesterId: string,
+    memberUserId: string,
+  ) {
+    await this.permissions.verify(collectionId, requesterId, 'owner');
+    const member = await this.findMemberOrFail(collectionId, memberUserId);
+
+    await this.prisma.collectionMember.delete({ where: { id: member.id } });
+  }
+
+  private async findMemberOrFail(collectionId: string, userId: string) {
+    const member = await this.prisma.collectionMember.findUnique({
+      where: { userId_collectionId: { userId, collectionId } },
+    });
+
+    if (!member) {
+      throw new NotFoundException('Member not found in this collection');
+    }
+
+    return member;
+  }
+
   //Update collection. ratingType/numericMin/numericMax/allowDecimals son inmutables
   //una vez que la colección tiene al menos una evaluación registrada.
   async update(collectionId: string, userId: string, dto: UpdateCollectionDto) {

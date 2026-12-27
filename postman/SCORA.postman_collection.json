@@ -182,7 +182,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"email\": \"owner_1798387971627569@scora-test.com\",\n    \"username\": \"owner_1798387971627569\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.740Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.740Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"email\": \"owner_1798388684397985@scora-test.com\",\n    \"username\": \"owner_1798388684397985\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.511Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.511Z\"\n  }\n}"
             },
             {
               "name": "201 · Register Member - Success",
@@ -225,7 +225,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n    \"email\": \"member_179838797176556@scora-test.com\",\n    \"username\": \"member_179838797176556\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.850Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.850Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n    \"email\": \"member_1798388684535147@scora-test.com\",\n    \"username\": \"member_1798388684535147\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.621Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.621Z\"\n  }\n}"
             },
             {
               "name": "201 · Register Writer - Success",
@@ -268,7 +268,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n    \"email\": \"writer_1798387971868437@scora-test.com\",\n    \"username\": \"writer_1798387971868437\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.951Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.951Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n    \"email\": \"writer_1798388684637612@scora-test.com\",\n    \"username\": \"writer_1798388684637612\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.720Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.720Z\"\n  }\n}"
             },
             {
               "name": "400 · Register - Failure (Email inválido)",
@@ -592,7 +592,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n    \"email\": \"member_179838797176556@scora-test.com\",\n    \"username\": \"member_179838797176556\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.850Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.850Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n    \"email\": \"member_1798388684535147@scora-test.com\",\n    \"username\": \"member_1798388684535147\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.621Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.621Z\"\n  }\n}"
             }
           ]
         },
@@ -701,7 +701,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n    \"email\": \"writer_1798387971868437@scora-test.com\",\n    \"username\": \"writer_1798387971868437\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.951Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.951Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n    \"email\": \"writer_1798388684637612@scora-test.com\",\n    \"username\": \"writer_1798388684637612\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.720Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.720Z\"\n  }\n}"
             }
           ]
         },
@@ -1273,7 +1273,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"email\": \"owner_1798387971627569@scora-test.com\",\n    \"username\": \"owner_1798387971627569\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:12:51.740Z\",\n    \"updatedAt\": \"2026-12-27T16:12:51.740Z\"\n  }\n}"
+              "body": "{\n  \"token\": \"eyJhbGciOiJIUzI1NiIs...\",\n  \"user\": {\n    \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"email\": \"owner_1798388684397985@scora-test.com\",\n    \"username\": \"owner_1798388684397985\",\n    \"language\": \"ES\",\n    \"createdAt\": \"2026-12-27T16:24:44.511Z\",\n    \"updatedAt\": \"2026-12-27T16:24:44.511Z\"\n  }\n}"
             },
             {
               "name": "401 · Login - Failure (Password incorrecta)",
@@ -1761,7 +1761,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"email\": \"owner_1798387971627569@scora-test.com\",\n  \"username\": \"owner_1798387971627569\",\n  \"language\": \"ES\",\n  \"createdAt\": \"2026-12-27T16:12:51.740Z\",\n  \"updatedAt\": \"2026-12-27T16:12:51.740Z\"\n}"
+              "body": "{\n  \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"email\": \"owner_1798388684397985@scora-test.com\",\n  \"username\": \"owner_1798388684397985\",\n  \"language\": \"ES\",\n  \"createdAt\": \"2026-12-27T16:24:44.511Z\",\n  \"updatedAt\": \"2026-12-27T16:24:44.511Z\"\n}"
             },
             {
               "name": "401 · Get Me - Failure (Sin token)",
@@ -1968,7 +1968,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.307Z\",\n  \"detailFields\": [\n    {\n      \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": [\n        {\n          \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        },\n        {\n          \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        }\n      ]\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.079Z\",\n  \"detailFields\": [\n    {\n      \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": [\n        {\n          \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        },\n        {\n          \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        }\n      ]\n    }\n  ]\n}"
             },
             {
               "name": "201 · Create Collection (SIMPLE) - Success",
@@ -2010,7 +2010,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"69371cfc-92ef-4777-8157-cbae9f9a7d6b\",\n  \"name\": \"RESTAURANTES\",\n  \"description\": null,\n  \"ratingType\": \"SIMPLE\",\n  \"numericMin\": null,\n  \"numericMax\": null,\n  \"allowDecimals\": false,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.333Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.333Z\",\n  \"detailFields\": []\n}"
+              "body": "{\n  \"id\": \"495d29c6-1f66-4036-90d9-3ea7b5a34b2b\",\n  \"name\": \"RESTAURANTES\",\n  \"description\": null,\n  \"ratingType\": \"SIMPLE\",\n  \"numericMin\": null,\n  \"numericMax\": null,\n  \"allowDecimals\": false,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.106Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.106Z\",\n  \"detailFields\": []\n}"
             },
             {
               "name": "400 · Create Collection - Failure (NUMERIC sin rango)",
@@ -2236,7 +2236,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"69371cfc-92ef-4777-8157-cbae9f9a7d6b\",\n  \"name\": \"RESTAURANTES\",\n  \"description\": null,\n  \"ratingType\": \"SIMPLE\",\n  \"numericMin\": null,\n  \"numericMax\": null,\n  \"allowDecimals\": false,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.333Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.333Z\",\n  \"detailFields\": []\n}"
+              "body": "{\n  \"id\": \"495d29c6-1f66-4036-90d9-3ea7b5a34b2b\",\n  \"name\": \"RESTAURANTES\",\n  \"description\": null,\n  \"ratingType\": \"SIMPLE\",\n  \"numericMin\": null,\n  \"numericMax\": null,\n  \"allowDecimals\": false,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.106Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.106Z\",\n  \"detailFields\": []\n}"
             }
           ]
         },
@@ -2607,7 +2607,7 @@
                 }
               ],
               "cookie": [],
-              "body": "[\n  {\n    \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n    \"name\": \"SCI-FI & CINEMA 2024\",\n    \"description\": \"Películas y series de ciencia ficción\",\n    \"ratingType\": \"NUMERIC\",\n    \"numericMin\": 1,\n    \"numericMax\": 10,\n    \"allowDecimals\": true,\n    \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n    \"updatedAt\": \"2026-12-27T16:12:52.307Z\",\n    \"_count\": {\n      \"items\": 0\n    },\n    \"itemCount\": 0,\n    \"role\": \"OWNER\"\n  },\n  {\n    \"id\": \"69371cfc-92ef-4777-8157-cbae9f9a7d6b\",\n    \"name\": \"RESTAURANTES\",\n    \"description\": null,\n    \"ratingType\": \"SIMPLE\",\n    \"numericMin\": null,\n    \"numericMax\": null,\n    \"allowDecimals\": false,\n    \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"createdAt\": \"2026-12-27T16:12:52.333Z\",\n    \"updatedAt\": \"2026-12-27T16:12:52.333Z\",\n    \"_count\": {\n      \"items\": 0\n    },\n    \"itemCount\": 0,\n    \"role\": \"OWNER\"\n  }\n]"
+              "body": "[\n  {\n    \"id\": \"495d29c6-1f66-4036-90d9-3ea7b5a34b2b\",\n    \"name\": \"RESTAURANTES\",\n    \"description\": null,\n    \"ratingType\": \"SIMPLE\",\n    \"numericMin\": null,\n    \"numericMax\": null,\n    \"allowDecimals\": false,\n    \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"createdAt\": \"2026-12-27T16:24:45.106Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.106Z\",\n    \"_count\": {\n      \"items\": 0\n    },\n    \"itemCount\": 0,\n    \"role\": \"OWNER\"\n  },\n  {\n    \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n    \"name\": \"SCI-FI & CINEMA 2024\",\n    \"description\": \"Películas y series de ciencia ficción\",\n    \"ratingType\": \"NUMERIC\",\n    \"numericMin\": 1,\n    \"numericMax\": 10,\n    \"allowDecimals\": true,\n    \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.079Z\",\n    \"_count\": {\n      \"items\": 0\n    },\n    \"itemCount\": 0,\n    \"role\": \"OWNER\"\n  }\n]"
             },
             {
               "name": "401 · Get My Collections - Failure (Sin token)",
@@ -2773,7 +2773,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.307Z\",\n  \"owner\": {\n    \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"email\": \"owner_1798387971627569@scora-test.com\",\n    \"username\": \"owner_1798387971627569\"\n  },\n  \"members\": [],\n  \"detailFields\": [\n    {\n      \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": [\n        {\n          \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        },\n        {\n          \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"OWNER\"\n}"
+              "body": "{\n  \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.079Z\",\n  \"owner\": {\n    \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"email\": \"owner_1798388684397985@scora-test.com\",\n    \"username\": \"owner_1798388684397985\"\n  },\n  \"members\": [],\n  \"detailFields\": [\n    {\n      \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": [\n        {\n          \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        },\n        {\n          \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"OWNER\"\n}"
             },
             {
               "name": "403 · Get Collection By Id - Failure (Usuario sin acceso)",
@@ -2860,7 +2860,36 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.307Z\",\n  \"owner\": {\n    \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"email\": \"owner_1798387971627569@scora-test.com\",\n    \"username\": \"owner_1798387971627569\"\n  },\n  \"members\": [\n    {\n      \"id\": \"7b9733aa-75f5-480d-9262-6f4408feb042\",\n      \"permission\": \"READ\",\n      \"userId\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"user\": {\n        \"id\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n        \"email\": \"member_179838797176556@scora-test.com\",\n        \"username\": \"member_179838797176556\"\n      }\n    },\n    {\n      \"id\": \"eabc0ad4-a46f-4197-afc3-89530b514257\",\n      \"permission\": \"WRITE\",\n      \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"user\": {\n        \"id\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n        \"email\": \"writer_1798387971868437@scora-test.com\",\n        \"username\": \"writer_1798387971868437\"\n      }\n    }\n  ],\n  \"detailFields\": [\n    {\n      \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": [\n        {\n          \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        },\n        {\n          \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"READ\"\n}"
+              "body": "{\n  \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.079Z\",\n  \"owner\": {\n    \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"email\": \"owner_1798388684397985@scora-test.com\",\n    \"username\": \"owner_1798388684397985\"\n  },\n  \"members\": [\n    {\n      \"id\": \"fcb0e687-44d7-4905-9b55-25a0bf77d562\",\n      \"permission\": \"READ\",\n      \"userId\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"user\": {\n        \"id\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n        \"email\": \"member_1798388684535147@scora-test.com\",\n        \"username\": \"member_1798388684535147\"\n      }\n    },\n    {\n      \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n      \"permission\": \"WRITE\",\n      \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"user\": {\n        \"id\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n        \"email\": \"writer_1798388684637612@scora-test.com\",\n        \"username\": \"writer_1798388684637612\"\n      }\n    }\n  ],\n  \"detailFields\": [\n    {\n      \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": [\n        {\n          \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        },\n        {\n          \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"READ\"\n}"
+            },
+            {
+              "name": "403 · Get Collection By Id - Failure (Miembro quitado)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"No permission to read this collection\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
             }
           ]
         },
@@ -3066,7 +3095,7 @@
                 }
               }
             },
-            "description": "**`POST /api/collections/:id/members`**\n\nComparte la colección con otro usuario registrado.\n\n**Quién puede usarlo:** Solo OWNER.\n\n### Parámetros en la URL\n\n| Parámetro | Tipo | Qué es |\n|---|---|---|\n| `id` | UUID | Id de la colección |\n\n### Body (JSON)\n\n| Campo | Tipo | Obligatorio | Reglas |\n|---|---|---|---|\n| `email` | string | Sí | Email de una cuenta existente. |\n| `permission` | `READ` o `WRITE` | Sí | `READ` solo consulta. `WRITE` además crea, edita y borra ítems, y evalúa. |\n\n### Respuesta exitosa\n\n`201` con `id`, `permission`, `userId` y `collectionId`.\n\n### Errores posibles\n\n| Código | `message` | Qué significa |\n|---|---|---|\n| 400 | Array de mensajes de validación, p. ej. `permission must be one of the following values: READ, WRITE` | Email con formato inválido o permiso inexistente. `OWNER` no se puede asignar. |\n| 400 | `No existe ningún usuario registrado con ese email` | Esa persona todavía no tiene cuenta. |\n| 400 | `No podés invitarte a vos mismo` | El email es el del propio dueño. |\n| 401 | `Unauthorized` | Falta el token, es inválido, venció, o el usuario ya no existe. Hay que volver a hacer login. |\n| 403 | `Only the owner can perform this action` | Solo el dueño puede hacerlo. Un miembro WRITE tampoco puede. |\n| 404 | `Collection not found` | No existe una colección con ese id (también si el id no tiene formato UUID). |\n| 409 | `Ese usuario ya es miembro de la colección` | Ya estaba invitado, con cualquier permiso. |\n\n### A tener en cuenta\n\nTodavía no existe un endpoint para cambiar el permiso de un miembro ni para quitarlo."
+            "description": "**`POST /api/collections/:id/members`**\n\nComparte la colección con otro usuario registrado.\n\n**Quién puede usarlo:** Solo OWNER.\n\n### Parámetros en la URL\n\n| Parámetro | Tipo | Qué es |\n|---|---|---|\n| `id` | UUID | Id de la colección |\n\n### Body (JSON)\n\n| Campo | Tipo | Obligatorio | Reglas |\n|---|---|---|---|\n| `email` | string | Sí | Email de una cuenta existente. |\n| `permission` | `READ` o `WRITE` | Sí | `READ` solo consulta. `WRITE` además crea, edita y borra ítems, y evalúa. |\n\n### Respuesta exitosa\n\n`201` con `id`, `permission`, `userId` y `collectionId`.\n\n### Errores posibles\n\n| Código | `message` | Qué significa |\n|---|---|---|\n| 400 | Array de mensajes de validación, p. ej. `permission must be one of the following values: READ, WRITE` | Email con formato inválido o permiso inexistente. `OWNER` no se puede asignar. |\n| 400 | `No existe ningún usuario registrado con ese email` | Esa persona todavía no tiene cuenta. |\n| 400 | `No podés invitarte a vos mismo` | El email es el del propio dueño. |\n| 401 | `Unauthorized` | Falta el token, es inválido, venció, o el usuario ya no existe. Hay que volver a hacer login. |\n| 403 | `Only the owner can perform this action` | Solo el dueño puede hacerlo. Un miembro WRITE tampoco puede. |\n| 404 | `Collection not found` | No existe una colección con ese id (también si el id no tiene formato UUID). |\n| 409 | `Ese usuario ya es miembro de la colección` | Ya estaba invitado, con cualquier permiso. |"
           },
           "response": [
             {
@@ -3111,7 +3140,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"7b9733aa-75f5-480d-9262-6f4408feb042\",\n  \"permission\": \"READ\",\n  \"userId\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\"\n}"
+              "body": "{\n  \"id\": \"fcb0e687-44d7-4905-9b55-25a0bf77d562\",\n  \"permission\": \"READ\",\n  \"userId\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
             },
             {
               "name": "201 · Add Member WRITE - Success",
@@ -3155,7 +3184,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"eabc0ad4-a46f-4197-afc3-89530b514257\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\"\n}"
+              "body": "{\n  \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
             },
             {
               "name": "400 · Add Member - Failure (Email no registrado)",
@@ -3478,7 +3507,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"eabc0ad4-a46f-4197-afc3-89530b514257\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\"\n}"
+              "body": "{\n  \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
             }
           ]
         },
@@ -4003,6 +4032,714 @@
           ]
         },
         {
+          "name": "Update Member Permission - Success",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('El permiso pasó a READ', () => pm.expect(json.permission).to.eql('READ'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{writerId}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"permission\": \"READ\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "**`PATCH /api/collections/:id/members/:userId`**\n\nCambia el permiso de un miembro. Tiene efecto en su próximo request, sin volver a iniciar sesión.\n\n**Quién puede usarlo:** Solo OWNER.\n\n### Parámetros en la URL\n\n| Parámetro | Tipo | Qué es |\n|---|---|---|\n| `id` | UUID | Id de la colección |\n| `userId` | UUID | Id del usuario miembro. Es el `userId` que viene en `members`, no el `id` de la membresía. |\n\n### Body (JSON)\n\n| Campo | Tipo | Obligatorio | Reglas |\n|---|---|---|---|\n| `permission` | `READ` o `WRITE` | Sí | Permiso nuevo. |\n\n### Respuesta exitosa\n\n`200` con `id`, `permission`, `userId` y `collectionId`.\n\n### Errores posibles\n\n| Código | `message` | Qué significa |\n|---|---|---|\n| 400 | Array de mensajes de validación, p. ej. `permission must be one of the following values: READ, WRITE` | Falta el permiso o no existe. `OWNER` no se puede asignar. |\n| 401 | `Unauthorized` | Falta el token, es inválido, venció, o el usuario ya no existe. Hay que volver a hacer login. |\n| 403 | `Only the owner can perform this action` | Solo el dueño puede hacerlo. Un miembro WRITE tampoco puede. |\n| 404 | `Collection not found` | No existe una colección con ese id (también si el id no tiene formato UUID). |\n| 404 | `Member not found in this collection` | Ese usuario no es miembro. También pasa con el id del dueño, que no figura como miembro. |"
+          },
+          "response": [
+            {
+              "name": "200 · Update Member Permission - Success",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"READ\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n  \"permission\": \"READ\",\n  \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
+            },
+            {
+              "name": "200 · Update Member Permission (volver a WRITE) - Success",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"WRITE\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
+            },
+            {
+              "name": "400 · Update Member Permission - Failure (Permiso inválido)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"OWNER\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": [\n    \"permission must be one of the following values: READ, WRITE\"\n  ],\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
+            },
+            {
+              "name": "403 · Update Member Permission - Failure (No es Owner)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{memberId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"WRITE\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Only the owner can perform this action\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            },
+            {
+              "name": "404 · Update Member Permission - Failure (No es miembro)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/00000000-0000-4000-8000-000000000000",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "00000000-0000-4000-8000-000000000000"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"READ\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Member not found in this collection\",\n  \"error\": \"Not Found\",\n  \"statusCode\": 404\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Member Permission (volver a WRITE) - Success",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('El permiso volvió a WRITE', () => pm.expect(json.permission).to.eql('WRITE'));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{writerId}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"permission\": \"WRITE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Deja al miembro con WRITE, que es lo que necesitan los requests siguientes.\n\nLa documentación completa del endpoint está en el request **Update Member Permission - Success**."
+          },
+          "response": [
+            {
+              "name": "200 · Update Member Permission (volver a WRITE) - Success",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"WRITE\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n  \"permission\": \"WRITE\",\n  \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Member Permission - Failure (Permiso inválido)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 400', () => pm.response.to.have.status(400));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"permission must be one of the following values: READ, WRITE\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{writerId}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"permission\": \"OWNER\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "`OWNER` no se puede asignar.\n\nLa documentación completa del endpoint está en el request **Update Member Permission - Success**."
+          },
+          "response": [
+            {
+              "name": "400 · Update Member Permission - Failure (Permiso inválido)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"OWNER\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": [\n    \"permission must be one of the following values: READ, WRITE\"\n  ],\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Member Permission - Failure (No es Owner)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 403', () => pm.response.to.have.status(403));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"Only the owner can perform this action\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{memberToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{memberId}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"permission\": \"WRITE\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Un miembro no puede subirse el permiso a sí mismo.\n\nLa documentación completa del endpoint está en el request **Update Member Permission - Success**."
+          },
+          "response": [
+            {
+              "name": "403 · Update Member Permission - Failure (No es Owner)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{memberId}}"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"WRITE\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Only the owner can perform this action\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Member Permission - Failure (No es miembro)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 404', () => pm.response.to.have.status(404));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"Member not found in this collection\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/00000000-0000-4000-8000-000000000000",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "00000000-0000-4000-8000-000000000000"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"permission\": \"READ\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "description": "Ese usuario no es miembro de la colección.\n\nLa documentación completa del endpoint está en el request **Update Member Permission - Success**."
+          },
+          "response": [
+            {
+              "name": "404 · Update Member Permission - Failure (No es miembro)",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/00000000-0000-4000-8000-000000000000",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "00000000-0000-4000-8000-000000000000"
+                  ]
+                },
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"permission\": \"READ\"\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Member not found in this collection\",\n  \"error\": \"Not Found\",\n  \"statusCode\": 404\n}"
+            }
+          ]
+        },
+        {
           "name": "Get Collection By Id - Success (Member ya invitado)",
           "event": [
             {
@@ -4071,7 +4808,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.307Z\",\n  \"owner\": {\n    \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"email\": \"owner_1798387971627569@scora-test.com\",\n    \"username\": \"owner_1798387971627569\"\n  },\n  \"members\": [\n    {\n      \"id\": \"7b9733aa-75f5-480d-9262-6f4408feb042\",\n      \"permission\": \"READ\",\n      \"userId\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"user\": {\n        \"id\": \"c3233b61-fff3-4552-9f94-e4d23fa10fdf\",\n        \"email\": \"member_179838797176556@scora-test.com\",\n        \"username\": \"member_179838797176556\"\n      }\n    },\n    {\n      \"id\": \"eabc0ad4-a46f-4197-afc3-89530b514257\",\n      \"permission\": \"WRITE\",\n      \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"user\": {\n        \"id\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n        \"email\": \"writer_1798387971868437@scora-test.com\",\n        \"username\": \"writer_1798387971868437\"\n      }\n    }\n  ],\n  \"detailFields\": [\n    {\n      \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n      \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n      \"options\": [\n        {\n          \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        },\n        {\n          \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"READ\"\n}"
+              "body": "{\n  \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Películas y series de ciencia ficción\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.079Z\",\n  \"owner\": {\n    \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"email\": \"owner_1798388684397985@scora-test.com\",\n    \"username\": \"owner_1798388684397985\"\n  },\n  \"members\": [\n    {\n      \"id\": \"fcb0e687-44d7-4905-9b55-25a0bf77d562\",\n      \"permission\": \"READ\",\n      \"userId\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"user\": {\n        \"id\": \"f074dc7c-78f0-450e-bb65-bc0ce1e410ab\",\n        \"email\": \"member_1798388684535147@scora-test.com\",\n        \"username\": \"member_1798388684535147\"\n      }\n    },\n    {\n      \"id\": \"17ba9e89-1b02-475b-834d-f41f19aedf93\",\n      \"permission\": \"WRITE\",\n      \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"user\": {\n        \"id\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n        \"email\": \"writer_1798388684637612@scora-test.com\",\n        \"username\": \"writer_1798388684637612\"\n      }\n    }\n  ],\n  \"detailFields\": [\n    {\n      \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"name\": \"Director\",\n      \"type\": \"STRING\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"name\": \"Año\",\n      \"type\": \"YEAR\",\n      \"required\": true,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": []\n    },\n    {\n      \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"name\": \"Genero\",\n      \"type\": \"MULTI_STRING\",\n      \"required\": false,\n      \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n      \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n      \"options\": [\n        {\n          \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n          \"value\": \"ACCIÓN\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        },\n        {\n          \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n          \"value\": \"DRAMA\",\n          \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n        }\n      ]\n    }\n  ],\n  \"currentUserPermission\": \"READ\"\n}"
             }
           ]
         },
@@ -4172,7 +4909,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Descripción actualizada desde Postman\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n  \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.632Z\"\n}"
+              "body": "{\n  \"id\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"name\": \"SCI-FI & CINEMA 2024\",\n  \"description\": \"Descripción actualizada desde Postman\",\n  \"ratingType\": \"NUMERIC\",\n  \"numericMin\": 1,\n  \"numericMax\": 10,\n  \"allowDecimals\": true,\n  \"ownerId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n  \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.494Z\"\n}"
             },
             {
               "name": "403 · Update Collection - Failure (No es Owner)",
@@ -4609,7 +5346,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"5a653205-1949-4d61-a551-e6d083888233\",\n  \"name\": \"Runtime\",\n  \"type\": \"NUMBER\",\n  \"required\": false,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.682Z\",\n  \"options\": []\n}"
+              "body": "{\n  \"id\": \"4d34ed80-a8da-44b0-8860-557fa6f782c1\",\n  \"name\": \"Runtime\",\n  \"type\": \"NUMBER\",\n  \"required\": false,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.543Z\",\n  \"options\": []\n}"
             },
             {
               "name": "400 · Add Detail Field - Failure (Tipo inválido)",
@@ -5058,7 +5795,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n  \"name\": \"LA BELLA Y LA BESTIA\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.736Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"4c6f2ff8-9f75-4f1a-9d63-aa1ce4245348\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": [\n          {\n            \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"554739e9-fd73-4bb7-9bc4-73f285fed62a\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"8b62b17b-8daa-4be4-bc36-f806e6de9e5b\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n  \"name\": \"LA BELLA Y LA BESTIA\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.607Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"5610d598-3253-4af9-9503-4c388b74bba6\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": [\n          {\n            \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"59d8137a-1d30-4176-bc99-c45fc37e0f5b\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"68b697e8-2016-4693-84c3-d30465491070\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          }\n        ]\n      }\n    }\n  ]\n}"
             },
             {
               "name": "201 · Create Item (colección SIMPLE) - Success",
@@ -5100,7 +5837,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"27d0406d-0e96-45f4-b53f-fbfc7d00b7a2\",\n  \"name\": \"PIZZERÍA DEL CENTRO\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"69371cfc-92ef-4777-8157-cbae9f9a7d6b\",\n  \"createdAt\": \"2026-12-27T16:12:52.761Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.761Z\",\n  \"detailValues\": []\n}"
+              "body": "{\n  \"id\": \"8aadca86-4368-4ad6-8818-37ac3a006ee9\",\n  \"name\": \"PIZZERÍA DEL CENTRO\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"495d29c6-1f66-4036-90d9-3ea7b5a34b2b\",\n  \"createdAt\": \"2026-12-27T16:24:45.631Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.631Z\",\n  \"detailValues\": []\n}"
             },
             {
               "name": "400 · Create Item - Failure (Falta campo required)",
@@ -5226,7 +5963,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"message\": \"El campo con id \\\"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\\\" no pertenece a esta colección\",\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
+              "body": "{\n  \"message\": \"El campo con id \\\"582576a6-4071-4552-9970-5d9e73401b77\\\" no pertenece a esta colección\",\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
             },
             {
               "name": "400 · Create Item - Failure (Imagen incompleta)",
@@ -5535,7 +6272,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"27d0406d-0e96-45f4-b53f-fbfc7d00b7a2\",\n  \"name\": \"PIZZERÍA DEL CENTRO\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"69371cfc-92ef-4777-8157-cbae9f9a7d6b\",\n  \"createdAt\": \"2026-12-27T16:12:52.761Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.761Z\",\n  \"detailValues\": []\n}"
+              "body": "{\n  \"id\": \"8aadca86-4368-4ad6-8818-37ac3a006ee9\",\n  \"name\": \"PIZZERÍA DEL CENTRO\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"495d29c6-1f66-4036-90d9-3ea7b5a34b2b\",\n  \"createdAt\": \"2026-12-27T16:24:45.631Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.631Z\",\n  \"detailValues\": []\n}"
             }
           ]
         },
@@ -5835,7 +6572,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"message\": \"El campo con id \\\"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\\\" no pertenece a esta colección\",\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
+              "body": "{\n  \"message\": \"El campo con id \\\"582576a6-4071-4552-9970-5d9e73401b77\\\" no pertenece a esta colección\",\n  \"error\": \"Bad Request\",\n  \"statusCode\": 400\n}"
             }
           ]
         },
@@ -6514,7 +7251,7 @@
                 }
               ],
               "cookie": [],
-              "body": "[\n  {\n    \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"name\": \"LA BELLA Y LA BESTIA\",\n    \"imageUrl\": null,\n    \"imagePublicId\": null,\n    \"averageScore\": null,\n    \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n    \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n    \"updatedAt\": \"2026-12-27T16:12:52.736Z\",\n    \"detailValues\": [\n      {\n        \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n        \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n        \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n        \"valueStringArray\": [],\n        \"valueNumber\": null,\n        \"field\": {\n          \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n          \"name\": \"Director\",\n          \"type\": \"STRING\",\n          \"required\": true,\n          \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n          \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n          \"options\": []\n        }\n      },\n      {\n        \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n        \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n        \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"valueString\": null,\n        \"valueStringArray\": [],\n        \"valueNumber\": 1991,\n        \"field\": {\n          \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n          \"name\": \"Año\",\n          \"type\": \"YEAR\",\n          \"required\": true,\n          \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n          \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n          \"options\": []\n        }\n      },\n      {\n        \"id\": \"4c6f2ff8-9f75-4f1a-9d63-aa1ce4245348\",\n        \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n        \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n        \"valueString\": null,\n        \"valueStringArray\": [\n          \"FANTASÍA\",\n          \"ROMANCE\"\n        ],\n        \"valueNumber\": null,\n        \"field\": {\n          \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n          \"name\": \"Genero\",\n          \"type\": \"MULTI_STRING\",\n          \"required\": false,\n          \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n          \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n          \"options\": [\n            {\n              \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n              \"value\": \"ACCIÓN\",\n              \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n            },\n            {\n              \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n              \"value\": \"DRAMA\",\n              \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n            },\n            {\n              \"id\": \"554739e9-fd73-4bb7-9bc4-73f285fed62a\",\n              \"value\": \"FANTASÍA\",\n              \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n            },\n            {\n              \"id\": \"8b62b17b-8daa-4be4-bc36-f806e6de9e5b\",\n              \"value\": \"ROMANCE\",\n              \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
+              "body": "[\n  {\n    \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"name\": \"LA BELLA Y LA BESTIA\",\n    \"imageUrl\": null,\n    \"imagePublicId\": null,\n    \"averageScore\": null,\n    \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n    \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.607Z\",\n    \"detailValues\": [\n      {\n        \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n        \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n        \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n        \"valueStringArray\": [],\n        \"valueNumber\": null,\n        \"field\": {\n          \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n          \"name\": \"Director\",\n          \"type\": \"STRING\",\n          \"required\": true,\n          \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n          \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n          \"options\": []\n        }\n      },\n      {\n        \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n        \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n        \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"valueString\": null,\n        \"valueStringArray\": [],\n        \"valueNumber\": 1991,\n        \"field\": {\n          \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n          \"name\": \"Año\",\n          \"type\": \"YEAR\",\n          \"required\": true,\n          \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n          \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n          \"options\": []\n        }\n      },\n      {\n        \"id\": \"5610d598-3253-4af9-9503-4c388b74bba6\",\n        \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n        \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n        \"valueString\": null,\n        \"valueStringArray\": [\n          \"FANTASÍA\",\n          \"ROMANCE\"\n        ],\n        \"valueNumber\": null,\n        \"field\": {\n          \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n          \"name\": \"Genero\",\n          \"type\": \"MULTI_STRING\",\n          \"required\": false,\n          \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n          \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n          \"options\": [\n            {\n              \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n              \"value\": \"ACCIÓN\",\n              \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n            },\n            {\n              \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n              \"value\": \"DRAMA\",\n              \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n            },\n            {\n              \"id\": \"59d8137a-1d30-4176-bc99-c45fc37e0f5b\",\n              \"value\": \"FANTASÍA\",\n              \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n            },\n            {\n              \"id\": \"68b697e8-2016-4693-84c3-d30465491070\",\n              \"value\": \"ROMANCE\",\n              \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n            }\n          ]\n        }\n      }\n    ]\n  }\n]"
             },
             {
               "name": "403 · Get Items By Collection - Failure (Sin acceso)",
@@ -6694,7 +7431,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n  \"name\": \"LA BELLA Y LA BESTIA\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n  \"updatedAt\": \"2026-12-27T16:12:52.736Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"4c6f2ff8-9f75-4f1a-9d63-aa1ce4245348\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": [\n          {\n            \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"554739e9-fd73-4bb7-9bc4-73f285fed62a\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"8b62b17b-8daa-4be4-bc36-f806e6de9e5b\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          }\n        ]\n      }\n    }\n  ],\n  \"evaluations\": []\n}"
+              "body": "{\n  \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n  \"name\": \"LA BELLA Y LA BESTIA\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.607Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"5610d598-3253-4af9-9503-4c388b74bba6\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": [\n          {\n            \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"59d8137a-1d30-4176-bc99-c45fc37e0f5b\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"68b697e8-2016-4693-84c3-d30465491070\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          }\n        ]\n      }\n    }\n  ],\n  \"evaluations\": []\n}"
             },
             {
               "name": "404 · Get Item By Id - Failure (No existe)",
@@ -6899,7 +7636,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n  \"updatedAt\": \"2026-12-27T16:12:53.011Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"4c6f2ff8-9f75-4f1a-9d63-aa1ce4245348\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": [\n          {\n            \"id\": \"d0882ad9-b276-4d38-b2b8-3eb542f75524\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"c799b10c-cf2e-493d-9a61-45ecd00ac2f6\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"554739e9-fd73-4bb7-9bc4-73f285fed62a\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          },\n          {\n            \"id\": \"8b62b17b-8daa-4be4-bc36-f806e6de9e5b\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"aff3b0b6-abc7-4e80-a9d9-8bc589c4e64b\"\n          }\n        ]\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.876Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"5610d598-3253-4af9-9503-4c388b74bba6\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n      \"valueString\": null,\n      \"valueStringArray\": [\n        \"FANTASÍA\",\n        \"ROMANCE\"\n      ],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\",\n        \"name\": \"Genero\",\n        \"type\": \"MULTI_STRING\",\n        \"required\": false,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": [\n          {\n            \"id\": \"a308978f-0a3d-4014-b46c-6a6738f31a60\",\n            \"value\": \"ACCIÓN\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"ab407080-7f10-419f-82d8-f7e68c66a114\",\n            \"value\": \"DRAMA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"59d8137a-1d30-4176-bc99-c45fc37e0f5b\",\n            \"value\": \"FANTASÍA\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          },\n          {\n            \"id\": \"68b697e8-2016-4693-84c3-d30465491070\",\n            \"value\": \"ROMANCE\",\n            \"fieldId\": \"fedf29a5-2c9c-41ef-bc15-b3e96b2a1b92\"\n          }\n        ]\n      }\n    }\n  ]\n}"
             },
             {
               "name": "200 · Update Item (vaciar campo opcional) - Success",
@@ -6942,7 +7679,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n  \"updatedAt\": \"2026-12-27T16:12:53.011Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.876Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    }\n  ]\n}"
             },
             {
               "name": "400 · Update Item - Failure (Vaciar campo required)",
@@ -7129,7 +7866,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"id\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n  \"createdAt\": \"2026-12-27T16:12:52.736Z\",\n  \"updatedAt\": \"2026-12-27T16:12:53.011Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"af00f710-6223-4f1e-b03d-b65faf5d9a22\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a4931a2c-0b43-4144-930d-23fdfcf66ee7\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"8f095fd9-a439-4ea3-b240-af5f01697acd\",\n      \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n      \"fieldId\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"9ebb1ce1-597e-4f9e-8e79-ccdf4a0b488b\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"c4882e01-3c1f-4e01-9984-d20f5ada6edc\",\n        \"createdAt\": \"2026-12-27T16:12:52.307Z\",\n        \"options\": []\n      }\n    }\n  ]\n}"
+              "body": "{\n  \"id\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n  \"name\": \"LA BELLA Y LA BESTIA (EDICION ESPECIAL)\",\n  \"imageUrl\": null,\n  \"imagePublicId\": null,\n  \"averageScore\": null,\n  \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n  \"createdAt\": \"2026-12-27T16:24:45.607Z\",\n  \"updatedAt\": \"2026-12-27T16:24:45.876Z\",\n  \"detailValues\": [\n    {\n      \"id\": \"e0d7997c-b47d-4593-9b4d-1dbd09675b1e\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n      \"valueString\": \"GARY TROUSDALE, KIRK WISE\",\n      \"valueStringArray\": [],\n      \"valueNumber\": null,\n      \"field\": {\n        \"id\": \"a78371fc-4685-4936-93c2-053d7f4394d9\",\n        \"name\": \"Director\",\n        \"type\": \"STRING\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    },\n    {\n      \"id\": \"38b15031-73c8-4ced-92c7-6f7a191da658\",\n      \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n      \"fieldId\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n      \"valueString\": null,\n      \"valueStringArray\": [],\n      \"valueNumber\": 1991,\n      \"field\": {\n        \"id\": \"582576a6-4071-4552-9970-5d9e73401b77\",\n        \"name\": \"Año\",\n        \"type\": \"YEAR\",\n        \"required\": true,\n        \"collectionId\": \"9062d420-1dad-4d5c-9db7-3491bc1a5b86\",\n        \"createdAt\": \"2026-12-27T16:24:45.079Z\",\n        \"options\": []\n      }\n    }\n  ]\n}"
             }
           ]
         },
@@ -7438,7 +8175,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"evaluation\": {\n    \"id\": \"6835e190-797d-407e-aa90-81a270c643c4\",\n    \"userId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"simpleRating\": null,\n    \"numericRating\": 9.5,\n    \"notes\": \"Excelente remake\",\n    \"createdAt\": \"2026-12-27T16:12:53.094Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.094Z\"\n  },\n  \"averageScore\": 9.5\n}"
+              "body": "{\n  \"evaluation\": {\n    \"id\": \"cdec920b-1f86-4a63-ac6f-56f3b53fefd2\",\n    \"userId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"simpleRating\": null,\n    \"numericRating\": 9.5,\n    \"notes\": \"Excelente remake\",\n    \"createdAt\": \"2026-12-27T16:24:45.956Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.956Z\"\n  },\n  \"averageScore\": 9.5\n}"
             },
             {
               "name": "201 · Upsert Evaluation (segundo usuario) - Success",
@@ -7480,7 +8217,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"evaluation\": {\n    \"id\": \"584085a0-b61b-4d01-a5c6-229cfc099385\",\n    \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n    \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:12:53.116Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.116Z\"\n  },\n  \"averageScore\": 9\n}"
+              "body": "{\n  \"evaluation\": {\n    \"id\": \"674835dc-99f2-4cbe-a391-f9bc9d4e87ee\",\n    \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n    \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:24:45.977Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.977Z\"\n  },\n  \"averageScore\": 9\n}"
             },
             {
               "name": "201 · Upsert Evaluation (SIMPLE) - Success",
@@ -7522,7 +8259,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"evaluation\": {\n    \"id\": \"1079261d-924f-495b-bd1a-c428c0ec37b8\",\n    \"userId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"itemId\": \"27d0406d-0e96-45f4-b53f-fbfc7d00b7a2\",\n    \"simpleRating\": true,\n    \"numericRating\": null,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:12:53.137Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.137Z\"\n  },\n  \"averageScore\": 100\n}"
+              "body": "{\n  \"evaluation\": {\n    \"id\": \"e4a512cd-a8eb-4b45-bddc-c430f78e48ca\",\n    \"userId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"itemId\": \"8aadca86-4368-4ad6-8818-37ac3a006ee9\",\n    \"simpleRating\": true,\n    \"numericRating\": null,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:24:45.998Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.998Z\"\n  },\n  \"averageScore\": 100\n}"
             },
             {
               "name": "400 · Upsert Evaluation - Failure (Encima del máximo)",
@@ -7915,7 +8652,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"evaluation\": {\n    \"id\": \"584085a0-b61b-4d01-a5c6-229cfc099385\",\n    \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n    \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:12:53.116Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.116Z\"\n  },\n  \"averageScore\": 9\n}"
+              "body": "{\n  \"evaluation\": {\n    \"id\": \"674835dc-99f2-4cbe-a391-f9bc9d4e87ee\",\n    \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n    \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:24:45.977Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.977Z\"\n  },\n  \"averageScore\": 9\n}"
             }
           ]
         },
@@ -8014,7 +8751,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"evaluation\": {\n    \"id\": \"1079261d-924f-495b-bd1a-c428c0ec37b8\",\n    \"userId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"itemId\": \"27d0406d-0e96-45f4-b53f-fbfc7d00b7a2\",\n    \"simpleRating\": true,\n    \"numericRating\": null,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:12:53.137Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.137Z\"\n  },\n  \"averageScore\": 100\n}"
+              "body": "{\n  \"evaluation\": {\n    \"id\": \"e4a512cd-a8eb-4b45-bddc-c430f78e48ca\",\n    \"userId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"itemId\": \"8aadca86-4368-4ad6-8818-37ac3a006ee9\",\n    \"simpleRating\": true,\n    \"numericRating\": null,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:24:45.998Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.998Z\"\n  },\n  \"averageScore\": 100\n}"
             }
           ]
         },
@@ -8892,7 +9629,7 @@
                 }
               ],
               "cookie": [],
-              "body": "[\n  {\n    \"id\": \"584085a0-b61b-4d01-a5c6-229cfc099385\",\n    \"userId\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n    \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:12:53.116Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.116Z\",\n    \"user\": {\n      \"id\": \"26a8502e-9cc8-4931-82d2-2cef95fa9c64\",\n      \"username\": \"writer_1798387971868437\"\n    }\n  },\n  {\n    \"id\": \"6835e190-797d-407e-aa90-81a270c643c4\",\n    \"userId\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n    \"itemId\": \"e77c1c2e-ad95-4a86-886f-601ab9e793ae\",\n    \"simpleRating\": null,\n    \"numericRating\": 9.5,\n    \"notes\": \"Excelente remake\",\n    \"createdAt\": \"2026-12-27T16:12:53.094Z\",\n    \"updatedAt\": \"2026-12-27T16:12:53.094Z\",\n    \"user\": {\n      \"id\": \"333b0506-b7f4-49f1-924d-8a107bcde146\",\n      \"username\": \"owner_1798387971627569\"\n    }\n  }\n]"
+              "body": "[\n  {\n    \"id\": \"674835dc-99f2-4cbe-a391-f9bc9d4e87ee\",\n    \"userId\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n    \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"simpleRating\": null,\n    \"numericRating\": 8.5,\n    \"notes\": null,\n    \"createdAt\": \"2026-12-27T16:24:45.977Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.977Z\",\n    \"user\": {\n      \"id\": \"8c79e164-f2d7-4b11-8daf-fcb043de34a6\",\n      \"username\": \"writer_1798388684637612\"\n    }\n  },\n  {\n    \"id\": \"cdec920b-1f86-4a63-ac6f-56f3b53fefd2\",\n    \"userId\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n    \"itemId\": \"1c729d86-81d9-4187-a028-9f206b34b4d1\",\n    \"simpleRating\": null,\n    \"numericRating\": 9.5,\n    \"notes\": \"Excelente remake\",\n    \"createdAt\": \"2026-12-27T16:24:45.956Z\",\n    \"updatedAt\": \"2026-12-27T16:24:45.956Z\",\n    \"user\": {\n      \"id\": \"96b81b9c-2b77-48fe-bb53-1cde641db3a8\",\n      \"username\": \"owner_1798388684397985\"\n    }\n  }\n]"
             },
             {
               "name": "403 · Get Evaluations For Item - Failure (Sin acceso)",
@@ -9394,7 +10131,7 @@
                 }
               ],
               "cookie": [],
-              "body": "{\n  \"uploadUrl\": \"https://scora-test.testaccount.r2.cloudflarestorage.com/items/c4882e01-3c1f-4e01-9984-d20f5ada6edc/e9b51a72-2ffc-4125-95ac-2f32777038ed.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=k%2F20261227%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261227T161253Z&X-Amz-Expires=300&X-Amz-Signature=63317d7aabec14f5b9476a41e7ee7f10c3599a7da18d7b711541789b4940dc54&X-Amz-SignedHeaders=host&x-id=PutObject\",\n  \"key\": \"items/c4882e01-3c1f-4e01-9984-d20f5ada6edc/e9b51a72-2ffc-4125-95ac-2f32777038ed.jpg\",\n  \"publicUrl\": \"https://example.r2.dev/items/c4882e01-3c1f-4e01-9984-d20f5ada6edc/e9b51a72-2ffc-4125-95ac-2f32777038ed.jpg\",\n  \"expiresIn\": 300\n}"
+              "body": "{\n  \"uploadUrl\": \"https://scora-test.testaccount.r2.cloudflarestorage.com/items/9062d420-1dad-4d5c-9db7-3491bc1a5b86/90d1c379-c6d9-458b-bc64-258ea37354dd.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=k%2F20261227%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261227T162446Z&X-Amz-Expires=300&X-Amz-Signature=83edb17a9665713fc0130cd2406c3867dce03b0e42516f9cedf02664392be5b4&X-Amz-SignedHeaders=host&x-id=PutObject\",\n  \"key\": \"items/9062d420-1dad-4d5c-9db7-3491bc1a5b86/90d1c379-c6d9-458b-bc64-258ea37354dd.jpg\",\n  \"publicUrl\": \"https://example.r2.dev/items/9062d420-1dad-4d5c-9db7-3491bc1a5b86/90d1c379-c6d9-458b-bc64-258ea37354dd.jpg\",\n  \"expiresIn\": 300\n}"
             },
             {
               "name": "400 · Presign Upload - Failure (Content-Type no permitido)",
@@ -9979,6 +10716,368 @@
               ],
               "cookie": [],
               "body": "{\n  \"message\": \"Only the owner can perform this action\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            }
+          ]
+        },
+        {
+          "name": "Remove Member - Success",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 204', () => pm.response.to.have.status(204));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{memberId}}"
+              ]
+            },
+            "description": "**`DELETE /api/collections/:id/members/:userId`**\n\nQuita a un miembro, que pierde el acceso a la colección en el momento.\n\n**Quién puede usarlo:** Solo OWNER. Un miembro no puede quitarse a sí mismo.\n\n### Parámetros en la URL\n\n| Parámetro | Tipo | Qué es |\n|---|---|---|\n| `id` | UUID | Id de la colección |\n| `userId` | UUID | Id del usuario miembro. Es el `userId` que viene en `members`, no el `id` de la membresía. |\n\n### Body (JSON)\n\nNo lleva body.\n\n### Respuesta exitosa\n\n`204` sin contenido.\n\n### Errores posibles\n\n| Código | `message` | Qué significa |\n|---|---|---|\n| 401 | `Unauthorized` | Falta el token, es inválido, venció, o el usuario ya no existe. Hay que volver a hacer login. |\n| 403 | `Only the owner can perform this action` | Solo el dueño puede hacerlo. Un miembro WRITE tampoco puede. |\n| 404 | `Collection not found` | No existe una colección con ese id (también si el id no tiene formato UUID). |\n| 404 | `Member not found in this collection` | Ese usuario no es miembro. También pasa con el id del dueño, que no figura como miembro. |\n\n### A tener en cuenta\n\nSus evaluaciones no se borran y siguen contando en el puntaje de los ítems. Se lo puede volver a invitar."
+          },
+          "response": [
+            {
+              "name": "204 · Remove Member - Success",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{memberId}}"
+                  ]
+                }
+              },
+              "status": "No Content",
+              "code": 204,
+              "_postman_previewlanguage": "text",
+              "header": [],
+              "cookie": [],
+              "body": ""
+            },
+            {
+              "name": "403 · Remove Member - Failure (No es Owner)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Only the owner can perform this action\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            },
+            {
+              "name": "404 · Remove Member - Failure (Ya no es miembro)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{memberId}}"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Member not found in this collection\",\n  \"error\": \"Not Found\",\n  \"statusCode\": 404\n}"
+            }
+          ]
+        },
+        {
+          "name": "Remove Member - Failure (No es Owner)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 403', () => pm.response.to.have.status(403));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"Only the owner can perform this action\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{writerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{writerId}}"
+              ]
+            },
+            "description": "Un miembro WRITE no puede quitar a otro.\n\nLa documentación completa del endpoint está en el request **Remove Member - Success**."
+          },
+          "response": [
+            {
+              "name": "403 · Remove Member - Failure (No es Owner)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{writerId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{writerId}}"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Only the owner can perform this action\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Collection By Id - Failure (Miembro quitado)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 403', () => pm.response.to.have.status(403));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"No permission to read this collection\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{memberToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}"
+              ]
+            },
+            "description": "Después de quitarlo, el usuario ya no puede ver la colección.\n\nLa documentación completa del endpoint está en el request **Get Collection By Id - Success (Owner)**."
+          },
+          "response": [
+            {
+              "name": "403 · Get Collection By Id - Failure (Miembro quitado)",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}"
+                  ]
+                }
+              },
+              "status": "Forbidden",
+              "code": 403,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"No permission to read this collection\",\n  \"error\": \"Forbidden\",\n  \"statusCode\": 403\n}"
+            }
+          ]
+        },
+        {
+          "name": "Remove Member - Failure (Ya no es miembro)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Responde 404', () => pm.response.to.have.status(404));",
+                  "pm.test('El mensaje de error es el esperado', () => {",
+                  "  pm.expect([].concat(pm.response.json().message).join(' | ')).to.include(\"Member not found in this collection\");",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{ownerToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "collections",
+                "{{collectionId}}",
+                "members",
+                "{{memberId}}"
+              ]
+            },
+            "description": "El usuario ya fue quitado.\n\nLa documentación completa del endpoint está en el request **Remove Member - Success**."
+          },
+          "response": [
+            {
+              "name": "404 · Remove Member - Failure (Ya no es miembro)",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{baseUrl}}/api/collections/{{collectionId}}/members/{{memberId}}",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "collections",
+                    "{{collectionId}}",
+                    "members",
+                    "{{memberId}}"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n  \"message\": \"Member not found in this collection\",\n  \"error\": \"Not Found\",\n  \"statusCode\": 404\n}"
             }
           ]
         },

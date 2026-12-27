@@ -16,6 +16,7 @@ import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { CreateDetailFieldDto } from './dto/create-detail-field.dto';
 import { JwtAuthGuard } from '../auth/guards/jwt-auth.guard';
 import { AddMemberDto } from './dto/add-member.dto';
+import { UpdateMemberDto } from './dto/update-member.dto';
 import { Request } from 'express';
 
 @Controller('collections')
@@ -53,6 +54,35 @@ export class CollectionsController {
       email: dto.email,
       permission: dto.permission,
     });
+  }
+
+  @Patch(':id/members/:userId')
+  updateMember(
+    @Param('id') collectionId: string,
+    @Param('userId') memberUserId: string,
+    @Req() req: Request,
+    @Body() dto: UpdateMemberDto,
+  ) {
+    return this.collectionsService.updateMember(
+      collectionId,
+      req.user.id,
+      memberUserId,
+      dto.permission,
+    );
+  }
+
+  @Delete(':id/members/:userId')
+  @HttpCode(204)
+  removeMember(
+    @Param('id') collectionId: string,
+    @Param('userId') memberUserId: string,
+    @Req() req: Request,
+  ) {
+    return this.collectionsService.removeMember(
+      collectionId,
+      req.user.id,
+      memberUserId,
+    );
   }
 
   @Patch(':id')
