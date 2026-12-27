@@ -2,7 +2,7 @@ import ExcelJS from 'exceljs';
 import path from 'node:path';
 
 export const ESCALA = { min: 1, max: 10 };
-export const TIPOS = ['TINTO', 'BLANCO', 'ROSADO', 'ESPUMANTE', 'NARANJO', 'FORTIFICADO', 'DULCE', 'OTRO'];
+export const TIPOS = ['TINTO', 'BLANCO', 'ROSADO', 'ESPUMANTE', 'BLEND'];
 const ANIO_MIN = 1900;
 const MAX_NOTAS = 1000;
 
@@ -19,7 +19,7 @@ const COLUMNAS = {
   notas: 'Notas',
   cargar: 'Cargar',
 };
-const OBLIGATORIAS = ['foto', 'nombre', 'bodega', 'tipo', 'puntaje'];
+const OBLIGATORIAS = ['foto', 'nombre', 'bodega', 'tipo'];
 
 // Misma regla que el backend: mayúsculas y sin espacios en los extremos.
 // Además unifica Unicode: "ó" puede venir como un carácter o como dos.
@@ -97,11 +97,13 @@ export function validarVinos(vinos, anioActual = new Date().getFullYear()) {
     if (!v.bodega) mal('falta la bodega');
     if (!TIPOS.includes(v.tipo)) mal(`tipo "${v.tipo}" no válido (${TIPOS.join(', ')})`);
 
-    if (v.puntaje === null) mal('falta el puntaje');
-    else if (!(v.puntaje >= ESCALA.min && v.puntaje <= ESCALA.max))
-      mal(`el puntaje tiene que estar entre ${ESCALA.min} y ${ESCALA.max}`);
-    else if (Number(v.puntaje.toFixed(2)) !== v.puntaje)
-      mal('el puntaje admite hasta 2 decimales');
+    if (
+      v.puntaje !== null &&
+      !(Number.isInteger(v.puntaje) && v.puntaje >= ESCALA.min && v.puntaje <= ESCALA.max)
+    )
+      mal(`el puntaje tiene que ser un entero entre ${ESCALA.min} y ${ESCALA.max}`);
+    // En Scora las notas son parte de la evaluación, que no existe sin puntaje.
+    if (v.puntaje === null && v.notas) mal('hay notas pero falta el puntaje');
 
     if (
       v.cosecha !== null &&

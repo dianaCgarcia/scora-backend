@@ -22,14 +22,15 @@ test('un vino completo no tiene problemas', () => {
   assert.deepEqual(validarVinos([vino()]), []);
 });
 
-test('la cosecha es opcional y el puntaje admite decimales', () => {
-  assert.deepEqual(validarVinos([vino({ cosecha: null, puntaje: 7.5 })]), []);
+test('la cosecha y el puntaje son opcionales', () => {
+  assert.deepEqual(validarVinos([vino({ cosecha: null, puntaje: null })]), []);
 });
 
 for (const [caso, cambios] of [
   ['sin bodega', { bodega: '' }],
-  ['tipo desconocido', { tipo: 'BLEND' }],
-  ['sin puntaje', { puntaje: null }],
+  ['tipo desconocido', { tipo: 'NARANJO' }],
+  ['notas sin puntaje', { puntaje: null, notas: 'Frutado' }],
+  ['puntaje con decimales', { puntaje: 7.5 }],
   ['puntaje fuera de escala', { puntaje: 11 }],
   ['puntaje que no es un número', { puntaje: NaN }],
   ['cosecha inválida', { cosecha: 20 }],

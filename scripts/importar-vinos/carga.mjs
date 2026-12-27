@@ -48,7 +48,7 @@ async function buscarOCrearColeccion(api, nombre, estado) {
     ratingType: 'NUMERIC',
     numericMin: ESCALA.min,
     numericMax: ESCALA.max,
-    allowDecimals: true,
+    allowDecimals: false,
     detailFields: CAMPOS.map(({ name, type, required = false, options }) => ({
       name,
       type,
@@ -122,11 +122,13 @@ export async function cargar({
         avance.itemId = item.id;
         await guardar();
       }
-      await api.evaluar({
-        itemId: avance.itemId,
-        numericRating: vino.puntaje,
-        ...(vino.notas && { notes: vino.notas }),
-      });
+      if (vino.puntaje !== null) {
+        await api.evaluar({
+          itemId: avance.itemId,
+          numericRating: vino.puntaje,
+          ...(vino.notas && { notes: vino.notas }),
+        });
+      }
       avance.listo = true;
       await guardar();
       avisar(`[${i + 1}/${pendientes.length}] ${vino.nombre}`);
