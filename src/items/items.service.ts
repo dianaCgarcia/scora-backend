@@ -6,10 +6,18 @@ import { R2Service } from '../common/r2/r2.service';
 import { NotFoundException, ConflictException } from '@nestjs/common';
 import { CollectionPermissionsService } from '../common/permissions/collection-permissions.service';
 import { DetailFieldValidationService } from '../common/detail-fields/detail-field-validation.service';
+import { SORTED_OPTIONS_INCLUDE } from '../common/detail-fields/sorted-options.include';
 import { normalizeCatalogText } from '../common/utils/normalize-text.util';
 
 const ITEM_DETAIL_INCLUDE = {
-  detailValues: { include: { field: { include: { options: true } } } },
+  detailValues: { include: { field: { include: SORTED_OPTIONS_INCLUDE } } },
+} as const;
+
+// El listado no trae field.options: el catálogo completo se repetiría en cada
+// ítem (con 220 bodegas y 300 vinos son 66.000 opciones). Para eso está
+// GET /collections/:id.
+const ITEM_LIST_INCLUDE = {
+  detailValues: { include: { field: true } },
 } as const;
 
 @Injectable()
@@ -78,7 +86,7 @@ export class ItemsService {
     return this.prisma.item.findMany({
       where: { collectionId },
       orderBy: { createdAt: 'desc' },
-      include: ITEM_DETAIL_INCLUDE,
+      include: ITEM_LIST_INCLUDE,
     });
   }
 

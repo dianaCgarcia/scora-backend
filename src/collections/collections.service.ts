@@ -10,6 +10,7 @@ import { CreateCollectionDto } from './dto/create-collection.dto';
 import { UpdateCollectionDto } from './dto/update-collection.dto';
 import { CreateDetailFieldDto } from './dto/create-detail-field.dto';
 import { CollectionPermissionsService } from '../common/permissions/collection-permissions.service';
+import { SORTED_OPTIONS_INCLUDE } from '../common/detail-fields/sorted-options.include';
 import { UsersService } from '../users/users.service';
 import {
   normalizeCatalogArray,
@@ -81,7 +82,7 @@ export class CollectionsService {
             }
           : undefined,
       },
-      include: { detailFields: { include: { options: true } } },
+      include: { detailFields: { include: SORTED_OPTIONS_INCLUDE } },
     });
   }
 
@@ -126,7 +127,7 @@ export class CollectionsService {
             user: { select: { id: true, email: true, username: true } },
           },
         },
-        detailFields: { include: { options: true } },
+        detailFields: { include: SORTED_OPTIONS_INCLUDE },
       },
     });
 
@@ -319,7 +320,7 @@ export class CollectionsService {
           ? { create: normalizeCatalogArray(dto.options).map((value) => ({ value })) }
           : undefined,
       },
-      include: { options: true },
+      include: SORTED_OPTIONS_INCLUDE,
     });
   }
 
