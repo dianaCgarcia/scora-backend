@@ -14,7 +14,7 @@ export const CAMPOS = [
 ];
 
 export const prepararFoto = (ruta) =>
-  sharp(ruta)
+  sharp(ruta, { failOn: 'error' }) // Acepta JPEG con defectos menores, que igual se ven bien.
     .rotate() // Aplica la orientación con la que se sacó la foto.
     .resize(LADO_MAXIMO, LADO_MAXIMO, { fit: 'inside', withoutEnlargement: true })
     .jpeg({ quality: 82 })

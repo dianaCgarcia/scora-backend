@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
 export const ESCALA = { min: 1, max: 10 };
-export const TIPOS = ['TINTO', 'BLANCO', 'ROSADO', 'ESPUMANTE', 'BLEND'];
+export const TIPOS = ['TINTO', 'BLANCO', 'ROSADO', 'ESPUMANTE', 'BLEND', 'LICORES'];
 const ANIO_MIN = 1900;
 const MAX_NOTAS = 1000;
 

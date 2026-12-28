@@ -21,7 +21,7 @@ comando continúa donde quedó. No borres ese archivo hasta terminar.
 ## Planilla
 
 Primera fila con los títulos. Son obligatorias `Foto` (ruta dentro de la carpeta, por ejemplo
-`Tannat/8-10 Pisano.jpg`), `Nombre`, `Bodega` y `Tipo` (Tinto, Blanco, Rosado, Espumante o Blend). Son
+`Tannat/8-10 Pisano.jpg`), `Nombre`, `Bodega` y `Tipo` (Tinto, Blanco, Rosado, Espumante, Blend o Licores). Son
 opcionales `Puntaje` (entero de 1 a 10, a nombre de quien inicia sesión), `Cepa` (varias separadas por
 coma), `Cosecha`, `País`, `Región`, `Notas` y `Cargar` (`No` saltea la fila).
 
