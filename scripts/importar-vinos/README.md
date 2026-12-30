@@ -15,7 +15,8 @@ node importar.mjs cargar --planilla vinos.xlsx --fotos "C:\ruta\Vinos" --api htt
 # 3. Cargar el resto: el mismo comando, sin --limite
 ```
 
-El avance se guarda junto a la planilla, en `avance-<servidor>.json`. Si la carga se corta, el mismo
+El avance se guarda junto a la planilla, en `avance-<servidor>.json`
+(`avance-destilados-<servidor>.json` para destilados). Si la carga se corta, el mismo
 comando continúa donde quedó. No borres ese archivo hasta terminar.
 
 ## Planilla
@@ -25,4 +26,13 @@ Primera fila con los títulos. Son obligatorias `Foto` (ruta dentro de la carpet
 opcionales `Puntaje` (entero de 1 a 10, a nombre de quien inicia sesión), `Cepa` (varias separadas por
 coma), `Cosecha`, `País`, `Región`, `Notas` y `Cargar` (`No` saltea la fila).
 
-Lo que se corrija en la planilla después de cargar un vino no se actualiza en Scora: hay que editarlo en la app.
+## Destilados
+
+El mismo script con `--tipo destilados` carga la colección Destilados. Las columnas obligatorias son `Foto`,
+`Nombre`, `Categoría` y `País` (varios separados por coma). Son opcionales `Tipo` y `Cargar`.
+
+```bash
+node importar.mjs validar --tipo destilados --planilla destilados.xlsx --fotos "C:\ruta\Destilados"
+```
+
+Lo que se corrija en la planilla después de cargar un ítem no se actualiza en Scora: hay que editarlo en la app.

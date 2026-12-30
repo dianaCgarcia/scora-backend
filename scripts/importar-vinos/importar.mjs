@@ -4,12 +4,33 @@ import { createInterface } from 'node:readline';
 import { parseArgs } from 'node:util';
 import sharp from 'sharp';
 import { crearApi } from './api.mjs';
-import { cargar } from './carga.mjs';
+import { CAMPOS, cargar } from './carga.mjs';
+import { CAMPOS_DESTILADOS, leerDestilados, validarDestilados } from './destilados.mjs';
 import { leerPlanilla, rutaFoto, validarVinos } from './planilla.mjs';
+
+// El avance de cada tipo va en su propio archivo: comparten carpeta sin mezclarse.
+const TIPOS_DE_CARGA = {
+  vinos: {
+    coleccion: 'Vinos',
+    campos: CAMPOS,
+    leer: leerPlanilla,
+    validar: validarVinos,
+    avance: 'avance',
+  },
+  destilados: {
+    coleccion: 'Destilados',
+    campos: CAMPOS_DESTILADOS,
+    leer: leerDestilados,
+    validar: validarDestilados,
+    avance: 'avance-destilados',
+  },
+};
 
 const AYUDA = `Uso:
   node importar.mjs validar --planilla vinos.xlsx --fotos CARPETA
   node importar.mjs cargar  --planilla vinos.xlsx --fotos CARPETA --api URL [--limite 10] [--coleccion Vinos]
+
+Para destilados, agregá --tipo destilados a cualquiera de los dos.
 
 "validar" revisa la planilla y las fotos, sin conectarse a ningún servidor.
 "cargar" pide email y contraseña de Scora (o usa SCORA_EMAIL y SCORA_PASSWORD).`;
@@ -49,12 +70,15 @@ async function main() {
       fotos: { type: 'string' },
       api: { type: 'string' },
       limite: { type: 'string' },
-      coleccion: { type: 'string', default: 'Vinos' },
+      coleccion: { type: 'string' },
+      tipo: { type: 'string', default: 'vinos' },
     },
   });
   const comando = positionals[0];
+  const tipo = Object.hasOwn(TIPOS_DE_CARGA, op.tipo) ? TIPOS_DE_CARGA[op.tipo] : null;
   const limite = op.limite === undefined ? Infinity : Number(op.limite);
   if (
+    !tipo ||
     !['validar', 'cargar'].includes(comando) ||
     !op.planilla ||
     !op.fotos ||
@@ -66,15 +90,15 @@ async function main() {
     return;
   }
 
-  const vinos = await leerPlanilla(op.planilla);
-  const problemas = [...validarVinos(vinos), ...(await validarFotos(vinos, op.fotos))];
+  const vinos = await tipo.leer(op.planilla);
+  const problemas = [...tipo.validar(vinos), ...(await validarFotos(vinos, op.fotos))];
   if (problemas.length) {
     console.log(problemas.join('\n'));
     console.log(`\n${problemas.length} problemas para corregir. No se cargó nada.`);
     process.exitCode = 1;
     return;
   }
-  console.log(`${vinos.length} vinos listos para cargar.`);
+  console.log(`${vinos.length} ${op.tipo} listos para cargar.`);
   if (comando === 'validar') return;
 
   const api = crearApi(op.api);
@@ -85,13 +109,14 @@ async function main() {
 
   // Un archivo de avance por servidor: lo cargado en el local no cuenta para Render.
   const servidor = new URL(op.api).host.replace(/[^a-z0-9.-]/gi, '_');
-  const archivoEstado = path.join(path.dirname(path.resolve(op.planilla)), `avance-${servidor}.json`);
+  const archivoEstado = path.join(path.dirname(path.resolve(op.planilla)), `${tipo.avance}-${servidor}.json`);
 
   const { cargados, fallos } = await cargar({
     api,
     vinos,
     carpetaFotos: op.fotos,
-    coleccion: op.coleccion,
+    coleccion: op.coleccion ?? tipo.coleccion,
+    campos: tipo.campos,
     archivoEstado,
     limite,
   });

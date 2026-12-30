@@ -35,7 +35,7 @@ async function guardarEstado(archivo, estado) {
   await rename(`${archivo}.tmp`, archivo);
 }
 
-async function buscarOCrearColeccion(api, nombre, estado) {
+async function buscarOCrearColeccion(api, nombre, campos, estado) {
   if (estado.coleccionId) return api.coleccion(estado.coleccionId);
   const existente = (await api.colecciones()).find((c) => normalizar(c.name) === normalizar(nombre));
   if (existente) {
@@ -49,7 +49,7 @@ async function buscarOCrearColeccion(api, nombre, estado) {
     numericMin: ESCALA.min,
     numericMax: ESCALA.max,
     allowDecimals: false,
-    detailFields: CAMPOS.map(({ name, type, required = false, options }) => ({
+    detailFields: campos.map(({ name, type, required = false, options }) => ({
       name,
       type,
       required,
@@ -58,8 +58,8 @@ async function buscarOCrearColeccion(api, nombre, estado) {
   });
 }
 
-function armarDetalles(vino, camposRemotos) {
-  return CAMPOS.flatMap((campo) => {
+function armarDetalles(vino, campos, camposRemotos) {
+  return campos.flatMap((campo) => {
     const remoto = camposRemotos.find((f) => f.name === campo.name);
     if (!remoto) throw new Error(`La colección no tiene el campo "${campo.name}"`);
     const valor = campo.valor(vino);
@@ -90,6 +90,7 @@ export async function cargar({
   vinos,
   carpetaFotos,
   coleccion,
+  campos = CAMPOS,
   archivoEstado,
   limite = Infinity,
   avisar = console.log,
@@ -97,7 +98,7 @@ export async function cargar({
   const estado = await leerEstado(archivoEstado);
   const guardar = () => guardarEstado(archivoEstado, estado);
 
-  const remota = await buscarOCrearColeccion(api, coleccion, estado);
+  const remota = await buscarOCrearColeccion(api, coleccion, campos, estado);
   estado.coleccionId = remota.id;
   await guardar();
 
@@ -117,7 +118,7 @@ export async function cargar({
           collectionId: remota.id,
           name: vino.nombre,
           ...avance.imagen,
-          detailValues: armarDetalles(vino, remota.detailFields),
+          detailValues: armarDetalles(vino, campos, remota.detailFields),
         });
         avance.itemId = item.id;
         await guardar();
