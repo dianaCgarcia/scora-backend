@@ -6,6 +6,12 @@ export const CAMPOS_DESTILADOS = [
   { name: 'País', type: 'MULTI_STRING', required: true, valor: (d) => d.pais },
 ];
 
+const ME_GUSTA = { SI: true, 'SÍ': true, NO: false };
+
+// Vacío: se carga sin evaluar.
+export const evaluacionDeDestilado = (d) =>
+  d.meGusta === '' ? null : { simpleRating: ME_GUSTA[d.meGusta] };
+
 export async function leerDestilados(archivo) {
   const filas = await leerFilas(archivo, {
     nombreHoja: 'Destilados',
@@ -15,6 +21,7 @@ export async function leerDestilados(archivo) {
       categoria: 'Categoría',
       tipo: 'Tipo',
       pais: 'País',
+      meGusta: 'Me gusta',
       cargar: 'Cargar',
     },
     obligatorias: ['foto', 'nombre', 'categoria', 'pais'],
@@ -26,7 +33,7 @@ export async function leerDestilados(archivo) {
     categoria: normalizar(leer('categoria')),
     tipo: normalizar(leer('tipo')),
     pais: lista(leer('pais')),
-    puntaje: null, // Se cargan sin evaluar.
+    meGusta: normalizar(leer('meGusta')),
   }));
 }
 
@@ -38,6 +45,8 @@ export function validarDestilados(destilados) {
     if (!d.foto) problemas.push(`Fila ${d.fila}: falta la foto`);
     if (!d.categoria) problemas.push(`Fila ${d.fila}: falta la categoría`);
     if (!d.pais.length) problemas.push(`Fila ${d.fila}: falta el país`);
+    if (d.meGusta !== '' && !Object.hasOwn(ME_GUSTA, d.meGusta))
+      problemas.push(`Fila ${d.fila}: "Me gusta" tiene que ser Sí, No o quedar vacío`);
   }
   return [...problemas, ...buscarRepetidos(destilados)];
 }

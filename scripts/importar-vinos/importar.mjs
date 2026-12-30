@@ -5,21 +5,30 @@ import { parseArgs } from 'node:util';
 import sharp from 'sharp';
 import { crearApi } from './api.mjs';
 import { CAMPOS, cargar } from './carga.mjs';
-import { CAMPOS_DESTILADOS, leerDestilados, validarDestilados } from './destilados.mjs';
+import {
+  CAMPOS_DESTILADOS,
+  evaluacionDeDestilado,
+  leerDestilados,
+  validarDestilados,
+} from './destilados.mjs';
 import { leerPlanilla, rutaFoto, validarVinos } from './planilla.mjs';
 
 // El avance de cada tipo va en su propio archivo: comparten carpeta sin mezclarse.
 const TIPOS_DE_CARGA = {
   vinos: {
     coleccion: 'Vinos',
-    campos: CAMPOS,
+    opciones: { campos: CAMPOS },
     leer: leerPlanilla,
     validar: validarVinos,
     avance: 'avance',
   },
   destilados: {
     coleccion: 'Destilados',
-    campos: CAMPOS_DESTILADOS,
+    opciones: {
+      campos: CAMPOS_DESTILADOS,
+      motor: { ratingType: 'SIMPLE' },
+      evaluacion: evaluacionDeDestilado,
+    },
     leer: leerDestilados,
     validar: validarDestilados,
     avance: 'avance-destilados',
@@ -116,7 +125,7 @@ async function main() {
     vinos,
     carpetaFotos: op.fotos,
     coleccion: op.coleccion ?? tipo.coleccion,
-    campos: tipo.campos,
+    ...tipo.opciones,
     archivoEstado,
     limite,
   });

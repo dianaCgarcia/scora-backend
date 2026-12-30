@@ -4,7 +4,7 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { test } from 'node:test';
-import { leerDestilados, validarDestilados } from './destilados.mjs';
+import { evaluacionDeDestilado, leerDestilados, validarDestilados } from './destilados.mjs';
 
 const destilado = (cambios = {}) => ({
   fila: 2,
@@ -13,7 +13,7 @@ const destilado = (cambios = {}) => ({
   categoria: 'RON',
   tipo: '',
   pais: ['CUBA'],
-  puntaje: null,
+  meGusta: '',
   ...cambios,
 });
 
@@ -25,12 +25,19 @@ for (const [caso, cambios] of [
   ['sin nombre', { nombre: '' }],
   ['sin foto', { foto: '' }],
   ['sin categoría', { categoria: '' }],
+  ['con "Me gusta" inválido', { meGusta: 'QUIZÁS' }],
   ['sin país', { pais: [] }],
 ]) {
   test(`detecta destilado ${caso}`, () => {
     assert.equal(validarDestilados([destilado(cambios)]).length, 1);
   });
 }
+
+test('"Me gusta" es Sí, No o sin evaluar', () => {
+  assert.deepEqual(evaluacionDeDestilado(destilado({ meGusta: 'SÍ' })), { simpleRating: true });
+  assert.deepEqual(evaluacionDeDestilado(destilado({ meGusta: 'NO' })), { simpleRating: false });
+  assert.equal(evaluacionDeDestilado(destilado()), null);
+});
 
 test('detecta destilados repetidos', () => {
   const problemas = validarDestilados([destilado(), destilado({ fila: 3, foto: 'b.jpg' })]);

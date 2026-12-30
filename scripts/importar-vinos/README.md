@@ -29,7 +29,8 @@ coma), `Cosecha`, `País`, `Región`, `Notas` y `Cargar` (`No` saltea la fila).
 ## Destilados
 
 El mismo script con `--tipo destilados` carga la colección Destilados. Las columnas obligatorias son `Foto`,
-`Nombre`, `Categoría` y `País` (varios separados por coma). Son opcionales `Tipo` y `Cargar`.
+`Nombre`, `Categoría` y `País` (varios separados por coma). Son opcionales `Tipo`, `Cargar` y
+`Me gusta` (`Sí`, `No` o vacío para no evaluar). La colección usa evaluación simple.
 
 ```bash
 node importar.mjs validar --tipo destilados --planilla destilados.xlsx --fotos "C:\ruta\Destilados"

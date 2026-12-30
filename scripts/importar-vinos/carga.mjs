@@ -13,6 +13,17 @@ export const CAMPOS = [
   { name: 'Región', type: 'MULTI_STRING', valor: (v) => (v.region ? [v.region] : []) },
 ];
 
+export const PUNTAJE_NUMERICO = {
+  ratingType: 'NUMERIC',
+  numericMin: ESCALA.min,
+  numericMax: ESCALA.max,
+  allowDecimals: false,
+};
+
+// Devuelve null si el vino no tiene puntaje: se carga sin evaluar.
+const evaluacionDeVino = (v) =>
+  v.puntaje === null ? null : { numericRating: v.puntaje, ...(v.notas && { notes: v.notas }) };
+
 export const prepararFoto = (ruta) =>
   sharp(ruta, { failOn: 'error' }) // Acepta JPEG con defectos menores, que igual se ven bien.
     .rotate() // Aplica la orientación con la que se sacó la foto.
@@ -35,7 +46,7 @@ async function guardarEstado(archivo, estado) {
   await rename(`${archivo}.tmp`, archivo);
 }
 
-async function buscarOCrearColeccion(api, nombre, campos, estado) {
+async function buscarOCrearColeccion(api, { nombre, campos, motor }, estado) {
   if (estado.coleccionId) return api.coleccion(estado.coleccionId);
   const existente = (await api.colecciones()).find((c) => normalizar(c.name) === normalizar(nombre));
   if (existente) {
@@ -45,10 +56,7 @@ async function buscarOCrearColeccion(api, nombre, campos, estado) {
   }
   return api.crearColeccion({
     name: nombre,
-    ratingType: 'NUMERIC',
-    numericMin: ESCALA.min,
-    numericMax: ESCALA.max,
-    allowDecimals: false,
+    ...motor,
     detailFields: campos.map(({ name, type, required = false, options }) => ({
       name,
       type,
@@ -91,6 +99,8 @@ export async function cargar({
   carpetaFotos,
   coleccion,
   campos = CAMPOS,
+  motor = PUNTAJE_NUMERICO,
+  evaluacion = evaluacionDeVino,
   archivoEstado,
   limite = Infinity,
   avisar = console.log,
@@ -98,7 +108,7 @@ export async function cargar({
   const estado = await leerEstado(archivoEstado);
   const guardar = () => guardarEstado(archivoEstado, estado);
 
-  const remota = await buscarOCrearColeccion(api, coleccion, campos, estado);
+  const remota = await buscarOCrearColeccion(api, { nombre: coleccion, campos, motor }, estado);
   estado.coleccionId = remota.id;
   await guardar();
 
@@ -123,13 +133,8 @@ export async function cargar({
         avance.itemId = item.id;
         await guardar();
       }
-      if (vino.puntaje !== null) {
-        await api.evaluar({
-          itemId: avance.itemId,
-          numericRating: vino.puntaje,
-          ...(vino.notas && { notes: vino.notas }),
-        });
-      }
+      const datosEvaluacion = evaluacion(vino);
+      if (datosEvaluacion) await api.evaluar({ itemId: avance.itemId, ...datosEvaluacion });
       avance.listo = true;
       await guardar();
       avisar(`[${i + 1}/${pendientes.length}] ${vino.nombre}`);
