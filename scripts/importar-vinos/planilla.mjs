@@ -28,7 +28,7 @@ const OBLIGATORIAS = ['foto', 'nombre', 'bodega', 'tipo'];
 export const normalizar = (texto) =>
   String(texto ?? '').normalize('NFC').replace(/\s+/g, ' ').trim().toUpperCase();
 
-const lista = (texto) => [
+export const lista = (texto) => [
   ...new Set(String(texto ?? '').split(/[,;]/).map(normalizar).filter(Boolean)),
 ];
 
@@ -47,52 +47,76 @@ function valorDeCelda(celda) {
   return v.text ?? '';
 }
 
-export async function leerPlanilla(archivo) {
+/** Filas de la planilla, cada una con su número y una función para leer sus celdas por clave. */
+export async function leerFilas(archivo, { nombreHoja, columnas, obligatorias }) {
   const libro = new ExcelJS.Workbook();
   // Las imágenes no se usan y exceljs falla con las que guardan algunos programas, así que se quitan.
   const zip = await JSZip.loadAsync(await readFile(archivo));
   zip.remove('xl/drawings');
   await libro.xlsx.load(await zip.generateAsync({ type: 'nodebuffer' }), { ignoreNodes: ['drawing'] });
-  const hoja = libro.getWorksheet('Vinos') ?? libro.worksheets[0];
+  const hoja = libro.getWorksheet(nombreHoja) ?? libro.worksheets[0];
 
   const indices = {};
   hoja.getRow(1).eachCell((celda, i) => {
     const titulo = normalizar(valorDeCelda(celda));
-    for (const [clave, nombre] of Object.entries(COLUMNAS)) {
+    for (const [clave, nombre] of Object.entries(columnas)) {
       if (normalizar(nombre) === titulo) indices[clave] = i;
     }
   });
-  const faltan = OBLIGATORIAS.filter((c) => !indices[c]).map((c) => COLUMNAS[c]);
+  const faltan = obligatorias.filter((c) => !indices[c]).map((c) => columnas[c]);
   if (faltan.length) throw new Error(`Faltan columnas en la planilla: ${faltan.join(', ')}`);
 
-  const vinos = [];
+  const filas = [];
   hoja.eachRow((fila, n) => {
     if (n === 1) return;
     const leer = (c) => (indices[c] ? valorDeCelda(fila.getCell(indices[c])) : '');
-    const foto = String(leer('foto')).trim();
-    if (!foto && !String(leer('nombre')).trim()) return;
+    if (!String(leer('foto')).trim() && !String(leer('nombre')).trim()) return;
     if (normalizar(leer('cargar')) === 'NO') return;
-    vinos.push({
-      fila: n,
-      foto,
-      nombre: normalizar(leer('nombre')),
-      bodega: normalizar(leer('bodega')),
-      tipo: normalizar(leer('tipo')),
-      cepa: lista(leer('cepa')),
-      cosecha: numero(leer('cosecha')),
-      pais: normalizar(leer('pais')),
-      region: normalizar(leer('region')),
-      puntaje: numero(leer('puntaje')),
-      notas: String(leer('notas')).trim(),
-    });
+    filas.push({ fila: n, leer });
   });
-  return vinos;
+  return filas;
+}
+
+export async function leerPlanilla(archivo) {
+  const filas = await leerFilas(archivo, {
+    nombreHoja: 'Vinos',
+    columnas: COLUMNAS,
+    obligatorias: OBLIGATORIAS,
+  });
+  return filas.map(({ fila, leer }) => ({
+    fila,
+    foto: String(leer('foto')).trim(),
+    nombre: normalizar(leer('nombre')),
+    bodega: normalizar(leer('bodega')),
+    tipo: normalizar(leer('tipo')),
+    cepa: lista(leer('cepa')),
+    cosecha: numero(leer('cosecha')),
+    pais: normalizar(leer('pais')),
+    region: normalizar(leer('region')),
+    puntaje: numero(leer('puntaje')),
+    notas: String(leer('notas')).trim(),
+  }));
+}
+
+/** Los nombres y las fotos no se pueden repetir dentro de la colección. */
+export function buscarRepetidos(items) {
+  const problemas = [];
+  for (const campo of ['nombre', 'foto']) {
+    const vistos = new Map();
+    for (const item of items) {
+      const valor = item[campo];
+      if (!valor) continue;
+      const otra = vistos.get(valor);
+      if (otra) problemas.push(`Fila ${item.fila}: ${campo} repetido con la fila ${otra}: ${valor}`);
+      else vistos.set(valor, item.fila);
+    }
+  }
+  return problemas;
 }
 
 /** Devuelve los problemas como texto. Una lista vacía significa que se puede cargar. */
 export function validarVinos(vinos, anioActual = new Date().getFullYear()) {
   const problemas = [];
-  const vistos = { nombre: new Map(), foto: new Map() };
 
   for (const v of vinos) {
     const mal = (texto) => problemas.push(`Fila ${v.fila}: ${texto}`);
@@ -116,15 +140,8 @@ export function validarVinos(vinos, anioActual = new Date().getFullYear()) {
     )
       mal('la cosecha no es un año válido');
     if (v.notas.length > MAX_NOTAS) mal(`las notas superan los ${MAX_NOTAS} caracteres`);
-
-    for (const campo of ['nombre', 'foto']) {
-      if (!v[campo]) continue;
-      const otra = vistos[campo].get(v[campo]);
-      if (otra) mal(`${campo} repetido con la fila ${otra}: ${v[campo]}`);
-      else vistos[campo].set(v[campo], v.fila);
-    }
   }
-  return problemas;
+  return [...problemas, ...buscarRepetidos(vinos)];
 }
 
 /** Ruta de la foto, sin permitir que salga de la carpeta de fotos. */
