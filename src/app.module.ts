@@ -9,6 +9,7 @@ import { CollectionsModule } from './collections/collections.module';
 import { ItemsModule } from './items/items.module';
 import { UploadsModule } from './uploads/uploads.module';
 import { EvaluationsModule } from './evaluations/evaluations.module';
+import { PredictionsModule } from './predictions/predictions.module';
 
 @Module({
   imports: [
@@ -21,7 +22,8 @@ import { EvaluationsModule } from './evaluations/evaluations.module';
     CollectionsModule, 
     ItemsModule,
     UploadsModule,
-    EvaluationsModule
+    EvaluationsModule,
+    PredictionsModule,
   ],
   controllers: [AppController],
   providers: [AppService],

@@ -1,6 +1,7 @@
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module';
 import { ValidationPipe } from '@nestjs/common';
+import { allowPhotoBody } from './common/photo-body';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
@@ -17,6 +18,8 @@ async function bootstrap() {
   });
 
   app.setGlobalPrefix('api', {});
+
+  allowPhotoBody(app, '/api/predictions');
 
   app.useGlobalPipes(new ValidationPipe({
     whitelist: true,
